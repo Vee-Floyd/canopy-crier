@@ -5,27 +5,39 @@
     "stories": [
       {
         "headline": "Thaw Brings Smiles, Full Pantry",
-        "body": "The ice is off the river and Mickey reports the stores are fat after a mild winter. Captain Bram declared it \"the first day of something great\" from the big branch. Nobody knows what he meant. Everyone cheered anyway."
+        "body": "The ice is off the river and Mickey reports the stores are fat after a mild winter. Captain Bram declared it \"the first day of something great\" from the big branch. Nobody knows what he meant. Everyone cheered anyway.",
+        "image": "img/paper/day-001-thaw.svg",
+        "image_alt": "The sun over a thawing river, with baskets of food by a tree"
       },
       {
         "headline": "River Delivers a Kettle",
-        "body": "A dented tin kettle washed up by the mill this morning. Marty claimed it \"for science\" before it stopped dripping. Johan was overheard saying it would make \"a perfectly good bucket.\""
+        "body": "A dented tin kettle washed up by the mill this morning. Marty claimed it \"for science\" before it stopped dripping. Johan was overheard saying it would make \"a perfectly good bucket.\"",
+        "image": "img/paper/day-001-kettle.svg",
+        "image_alt": "A dented tin kettle in the river shallows"
       },
       {
         "headline": "Council Hears Tower Plan",
-        "body": "Johan, who rarely speaks at council, asked for lumber to build a tower \"to put us on the map.\" Bram loved it. Mickey asked how much wood. Johan did not answer."
+        "body": "Johan, who rarely speaks at council, asked for lumber to build a tower \"to put us on the map.\" Bram loved it. Mickey asked how much wood. Johan did not answer.",
+        "image": "img/paper/day-001-tower.svg",
+        "image_alt": "A blueprint sketch of a tall wooden tower with a question about its height"
       },
       {
         "headline": "Small Pop Behind the Raven's Shed",
-        "body": "Frogs report a loud bang and green smoke near Marty's workshop around noon. Marty says it was \"a planned noise.\" Judge Beatrice has asked to see him tomorrow."
+        "body": "Frogs report a loud bang and green smoke near Marty's workshop around noon. Marty says it was \"a planned noise.\" Judge Beatrice has asked to see him tomorrow.",
+        "image": "img/paper/day-001-shed.svg",
+        "image_alt": "Green smoke puffing out of a small wooden shed while a frog watches"
       },
       {
         "headline": "Name Our Home!",
-        "body": "The town still has no name. Bram has called a vote by week's end. Gus, from his barrel, suggested \"Nowhere,\" then laughed for several minutes."
+        "body": "The town still has no name. Bram has called a vote by week's end. Gus, from his barrel, suggested \"Nowhere,\" then laughed for several minutes.",
+        "image": "img/paper/day-001-vote.svg",
+        "image_alt": "A town sign with question marks for a name, a ballot box, and a badger laughing"
       },
       {
         "headline": "Darwin Spotted Leaving",
-        "body": "The fox headed east at dawn with a fresh roll of map paper. He did not say goodbye."
+        "body": "The fox headed east at dawn with a fresh roll of map paper. He did not say goodbye.",
+        "image": "img/paper/day-001-darwin.svg",
+        "image_alt": "A fox walking east toward the sunrise with a roll of map paper"
       }
     ]
   },
@@ -35,15 +47,37 @@
       "time": "evening",
       "text": "Official: we pick a name for our home by the end of the week. Drop your ideas below. Make it a name worth shouting from a tall tree.",
       "votes": 41,
-      "reactions": {"🙌": 18, "🌲": 9},
+      "reactions": {
+        "🙌": 18,
+        "🌲": 9
+      },
       "comments": [
-        {"author": "gus", "text": "Nowhere.", "replies": [
-          {"author": "gus", "text": "hahaha"},
-          {"author": "gus", "text": "hahahahahaha"}
-        ]},
-        {"author": "squirrel", "text": "Acorn Hollow?? anyone??"},
-        {"author": "carolyn", "text": "Something short that the little ones can say. And wash your paws before you vote."},
-        {"author": "rabbit", "text": "Not Nowhere please"}
+        {
+          "author": "gus",
+          "text": "Nowhere.",
+          "replies": [
+            {
+              "author": "gus",
+              "text": "hahaha"
+            },
+            {
+              "author": "gus",
+              "text": "hahahahahaha"
+            }
+          ]
+        },
+        {
+          "author": "squirrel",
+          "text": "Acorn Hollow?? anyone??"
+        },
+        {
+          "author": "carolyn",
+          "text": "Something short that the little ones can say. And wash your paws before you vote."
+        },
+        {
+          "author": "rabbit",
+          "text": "Not Nowhere please"
+        }
       ]
     },
     {
@@ -51,10 +85,18 @@
       "time": "afternoon",
       "text": "Marty, please come to my chambers tomorrow morning about today's noise. This is a conversation, not a trial.",
       "votes": 22,
-      "reactions": {"👀": 14},
+      "reactions": {
+        "👀": 14
+      },
       "comments": [
-        {"author": "marty", "text": "Happy to explain the science. It will take about three hours."},
-        {"author": "frog", "text": "it was green smoke your honor. GREEN"}
+        {
+          "author": "marty",
+          "text": "Happy to explain the science. It will take about three hours."
+        },
+        {
+          "author": "frog",
+          "text": "it was green smoke your honor. GREEN"
+        }
       ]
     },
     {
@@ -62,11 +104,23 @@
       "time": "noon",
       "text": "BIG BANG behind the raven's shed just now. Green smoke. My ears are still ringing. Is this normal???",
       "votes": 30,
-      "reactions": {"😱": 12, "💥": 8},
+      "reactions": {
+        "😱": 12,
+        "💥": 8
+      },
       "comments": [
-        {"author": "marty", "text": "That was a planned noise. Everything is fine. Please stop looking at my shed."},
-        {"author": "gus", "text": "The smoke was green. The omens are never green for no reason."},
-        {"author": "marty", "text": "It was copper, Gus. Copper burns green. It is not an omen, it is chemistry."}
+        {
+          "author": "marty",
+          "text": "That was a planned noise. Everything is fine. Please stop looking at my shed."
+        },
+        {
+          "author": "gus",
+          "text": "The smoke was green. The omens are never green for no reason."
+        },
+        {
+          "author": "marty",
+          "text": "It was copper, Gus. Copper burns green. It is not an omen, it is chemistry."
+        }
       ]
     },
     {
@@ -74,12 +128,27 @@
       "time": "midday",
       "text": "Asked council for lumber today. Going to build a tower. A tall one. To put us on the map.",
       "votes": 35,
-      "reactions": {"🏗️": 11, "🙌": 7},
+      "reactions": {
+        "🏗️": 11,
+        "🙌": 7
+      },
       "comments": [
-        {"author": "bram", "text": "Love it. A town needs something to point at. Let's talk height."},
-        {"author": "mickey", "text": "How much wood are we talking?"},
-        {"author": "marty", "text": "Some of us need lumber for actual progress, not a very tall stick."},
-        {"author": "squirrel", "text": "will there be a view of the river"}
+        {
+          "author": "bram",
+          "text": "Love it. A town needs something to point at. Let's talk height."
+        },
+        {
+          "author": "mickey",
+          "text": "How much wood are we talking?"
+        },
+        {
+          "author": "marty",
+          "text": "Some of us need lumber for actual progress, not a very tall stick."
+        },
+        {
+          "author": "squirrel",
+          "text": "will there be a view of the river"
+        }
       ]
     },
     {
@@ -89,11 +158,23 @@
       "image": "img/day-001-kettle.svg",
       "image_alt": "A drawing of a dented tin kettle sitting in the river shallows",
       "votes": 27,
-      "reactions": {"🔬": 10, "🫖": 6},
+      "reactions": {
+        "🔬": 10,
+        "🫖": 6
+      },
       "comments": [
-        {"author": "johan", "text": "Bucket."},
-        {"author": "marty", "text": "It is NOT a bucket."},
-        {"author": "gus", "text": "The river gives, and the raven takes before it stops dripping."}
+        {
+          "author": "johan",
+          "text": "Bucket."
+        },
+        {
+          "author": "marty",
+          "text": "It is NOT a bucket."
+        },
+        {
+          "author": "gus",
+          "text": "The river gives, and the raven takes before it stops dripping."
+        }
       ]
     },
     {
@@ -101,9 +182,14 @@
       "time": "dawn",
       "text": "Saw the fox head east with a roll of map paper before sunup. Didn't even wave. Rude? Or busy?",
       "votes": 12,
-      "reactions": {"🦊": 5},
+      "reactions": {
+        "🦊": 5
+      },
       "comments": [
-        {"author": "rabbit", "text": "busy. he's always busy"}
+        {
+          "author": "rabbit",
+          "text": "busy. he's always busy"
+        }
       ]
     },
     {
@@ -111,12 +197,28 @@
       "time": "dawn",
       "text": "Ice is off the river. Pantry is full. This is the first day of something great.",
       "votes": 63,
-      "reactions": {"🎉": 24, "🐺": 15, "🌱": 11},
+      "reactions": {
+        "🎉": 24,
+        "🐺": 15,
+        "🌱": 11
+      },
       "comments": [
-        {"author": "mickey", "text": "Counted the stores twice. We're in good shape for spring."},
-        {"author": "gus", "text": "Something great, or something?"},
-        {"author": "carolyn", "text": "Wet paws mean sniffles. My door is open. Bram, that means you too."},
-        {"author": "squirrel", "text": "LET'S GOOO"}
+        {
+          "author": "mickey",
+          "text": "Counted the stores twice. We're in good shape for spring."
+        },
+        {
+          "author": "gus",
+          "text": "Something great, or something?"
+        },
+        {
+          "author": "carolyn",
+          "text": "Wet paws mean sniffles. My door is open. Bram, that means you too."
+        },
+        {
+          "author": "squirrel",
+          "text": "LET'S GOOO"
+        }
       ]
     }
   ]

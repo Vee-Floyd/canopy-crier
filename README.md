@@ -8,7 +8,7 @@ A static site for a woodland town simulation: the daily paper, The Canopy Crier,
 2. Edit it:
    - `day`: the day number.
    - `season`: for example "Early Spring".
-   - `paper.stories`: the paper's stories in order. The first one is the front-page lead.
+   - `paper.stories`: the paper's stories in order. The first one is the front-page lead. Each story can have an `image` (a drawing) and `image_alt` (a short description of it).
    - `feed`: the day's posts, newest first. Each post has `author` (a key from `data/cast.json`), `time`, `text`, `votes`, `reactions`, and `comments`. A comment can have `replies`. A post can add an `image` (a drawing in `img/`) and `image_alt`.
 3. Add the day number to the list in `data/days.json`, for example `"days": [1, 2]`.
 4. Commit and push. The site picks it up within a minute or two.
@@ -17,7 +17,8 @@ A static site for a woodland town simulation: the daily paper, The Canopy Crier,
 
 - `data/cast.json`: everyone who can post, with their portrait in `avatars/`. Add townsfolk here before they post.
 - `avatars/`: drawn SVG portraits.
-- `img/`: drawings attached to posts.
+- `img/`: drawings attached to feed posts.
+- `img/paper/`: one drawing per paper story, named by day and story, for example `img/paper/day-002-tower.svg`. Simple drawn SVG, about 400 by 220, no photos.
 - `index.html`, `style.css`, `app.js`: the site itself. Pages: `#/paper` (latest issue and archive), `#/paper/N` (one issue), `#/feed`, `#/cast`.
 
 ## Content rules

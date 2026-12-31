@@ -48,9 +48,9 @@
     var h = '<article class="newspaper"><div class="masthead"><h1>The Canopy Crier</h1>' +
       '<div class="tag">All the news that floats down the river</div></div>' +
       '<div class="dateline"><span>Day ' + esc(issue.day) + '</span><span>' + esc(issue.season) + '</span><span>One acorn</span></div>';
-    if (lead) h += '<section class="lead"><h2>' + esc(lead.headline) + '</h2><p>' + esc(lead.body) + '</p></section>';
+    if (lead) h += '<section class="lead">' + storyImg(lead) + '<h2>' + esc(lead.headline) + '</h2><p>' + esc(lead.body) + '</p></section>';
     h += '<div class="cols">' + rest.map(function (st) {
-      return '<section class="story"><h3>' + esc(st.headline) + '</h3><p>' + esc(st.body) + '</p></section>';
+      return '<section class="story">' + storyImg(st) + '<h3>' + esc(st.headline) + '</h3><p>' + esc(st.body) + '</p></section>';
     }).join("") + '</div></article>';
     h += '<div class="issue-nav"><span>' + (older ? '<a href="#/paper/' + older + '">&larr; Day ' + older + '</a>' : '') + '</span>' +
       '<span>' + (newer ? '<a href="#/paper/' + newer + '">Day ' + newer + ' &rarr;</a>' : '') + '</span></div>';
@@ -60,6 +60,10 @@
         '</span><span class="hl">' + esc(is.season) + (first ? ': ' + esc(first.headline) : '') + '</span></a></li>';
     }).join("") + '</ul></section>';
     app.innerHTML = h;
+  }
+
+  function storyImg(st) {
+    return st.image ? '<img class="story-img" src="' + esc(st.image) + '" alt="' + esc(st.image_alt || "") + '">' : '';
   }
 
   function commentHTML(cast, c) {
