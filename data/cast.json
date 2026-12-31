@@ -1,13 +1,106 @@
 {
-  "bram":     {"name": "Captain Bram",     "handle": "captain_bram",   "species": "black wolf",   "role": "Leader of the town",              "avatar": "avatars/bram.svg",     "named": true},
-  "mickey":   {"name": "Mickey",           "handle": "mickey_stores",  "species": "golden eagle", "role": "Stores keeper, second in command", "avatar": "avatars/mickey.svg",   "named": true},
-  "johan":    {"name": "Johan",            "handle": "johan_builds",   "species": "gorilla",      "role": "Builder",                          "avatar": "avatars/johan.svg",    "named": true},
-  "marty":    {"name": "Marty",            "handle": "marty_for_science", "species": "raven",     "role": "Scientist",                        "avatar": "avatars/marty.svg",    "named": true},
-  "gus":      {"name": "Gus",              "handle": "gus_in_a_barrel", "species": "badger",      "role": "Philosopher of the rain barrel",   "avatar": "avatars/gus.svg",      "named": true},
-  "carolyn":  {"name": "Carolyn",          "handle": "nurse_carolyn",  "species": "mouse",        "role": "Healer",                           "avatar": "avatars/carolyn.svg",  "named": true},
-  "darwin":   {"name": "Darwin",           "handle": "darwin_maps",    "species": "fox",          "role": "Explorer and mapmaker",            "avatar": "avatars/darwin.svg",   "named": true},
-  "beatrice": {"name": "Judge Beatrice",   "handle": "judge_beatrice", "species": "bear",         "role": "Judge",                            "avatar": "avatars/beatrice.svg", "named": true},
-  "frog":     {"name": "a mill frog",      "handle": "frog_by_the_mill", "species": "frog",       "role": "Townsfolk",                        "avatar": "avatars/townsfolk.svg", "named": false},
-  "squirrel": {"name": "a squirrel",       "handle": "acorn_enjoyer",  "species": "squirrel",     "role": "Townsfolk",                        "avatar": "avatars/squirrel.svg", "named": false},
-  "rabbit":   {"name": "a rabbit",         "handle": "hop_along_holly", "species": "rabbit",      "role": "Townsfolk",                        "avatar": "avatars/rabbit.svg",   "named": false}
+  "bram": {
+    "name": "Captain Bram",
+    "handle": "captain_bram",
+    "species": "black wolf",
+    "role": "Leader of the town",
+    "avatar": "avatars/bram.svg",
+    "named": true
+  },
+  "mickey": {
+    "name": "Mickey",
+    "handle": "mickey_stores",
+    "species": "golden eagle",
+    "role": "Stores keeper, second in command",
+    "avatar": "avatars/mickey.svg",
+    "named": true
+  },
+  "johan": {
+    "name": "Johan",
+    "handle": "johan_builds",
+    "species": "gorilla",
+    "role": "Builder",
+    "avatar": "avatars/johan.svg",
+    "named": true
+  },
+  "marty": {
+    "name": "Marty",
+    "handle": "marty_for_science",
+    "species": "raven",
+    "role": "Scientist",
+    "avatar": "avatars/marty.svg",
+    "named": true
+  },
+  "gus": {
+    "name": "Gus",
+    "handle": "gus_in_a_barrel",
+    "species": "badger",
+    "role": "Philosopher of the rain barrel",
+    "avatar": "avatars/gus.svg",
+    "named": true
+  },
+  "carolyn": {
+    "name": "Carolyn",
+    "handle": "nurse_carolyn",
+    "species": "mouse",
+    "role": "Healer",
+    "avatar": "avatars/carolyn.svg",
+    "named": true
+  },
+  "darwin": {
+    "name": "Darwin",
+    "handle": "darwin_maps",
+    "species": "fox",
+    "role": "Explorer and mapmaker",
+    "avatar": "avatars/darwin.svg",
+    "named": true
+  },
+  "beatrice": {
+    "name": "Judge Beatrice",
+    "handle": "judge_beatrice",
+    "species": "bear",
+    "role": "Judge",
+    "avatar": "avatars/beatrice.svg",
+    "named": true
+  },
+  "frog": {
+    "name": "a mill frog",
+    "handle": "frog_by_the_mill",
+    "species": "frog",
+    "role": "Townsfolk",
+    "avatar": "avatars/townsfolk.svg",
+    "named": false
+  },
+  "squirrel": {
+    "name": "a squirrel",
+    "handle": "acorn_enjoyer",
+    "species": "squirrel",
+    "role": "Townsfolk",
+    "avatar": "avatars/squirrel.svg",
+    "named": false
+  },
+  "rabbit": {
+    "name": "a rabbit",
+    "handle": "hop_along_holly",
+    "species": "rabbit",
+    "role": "Townsfolk",
+    "avatar": "avatars/rabbit.svg",
+    "named": false
+  },
+  "hazel": {
+    "name": "the Hazel family",
+    "handle": "hazel_family_tree",
+    "species": "squirrels",
+    "role": "Townsfolk",
+    "avatar": "avatars/squirrel.svg",
+    "named": false
+  },
+  "tadpole": {
+    "name": "a tadpole",
+    "handle": "tiny_floaty_frog",
+    "species": "tadpole",
+    "role": "Townsfolk",
+    "avatar": "avatars/tadpole.svg",
+    "named": false
+  }
 }

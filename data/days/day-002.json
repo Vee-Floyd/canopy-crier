@@ -1,0 +1,224 @@
+{
+  "day": 2,
+  "season": "Early Spring",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Raven Fined Three Logs, Lab Banished to the Flats",
+        "body": "Judge Beatrice ruled against Marty this morning over yesterday's green smoke, which scorched the porch of the Hazel family of squirrels. Marty called it \"a cooking mishap involving the kettle.\" The court did not buy it. He owes three logs for repairs, and all experiments must move to the river flats, well away from the tree homes. Johan sat in the front row and did not hide his smile.",
+        "image": "img/paper/day-002-ruling.svg",
+        "image_alt": "A gavel striking the bench beside a stack of three logs"
+      },
+      {
+        "headline": "Drizzle Soaks the Wood Pile",
+        "body": "A grey, mild day turned to drizzle by afternoon, and the uncovered half of the town wood pile got soaked. Stores drop from decent to fair. Mickey says the cover \"was on the list.\" Several rabbits were heard asking whose list.",
+        "image": "img/paper/day-002-drizzle.svg",
+        "image_alt": "Rain falling on a wood pile that is only half covered by a tarp"
+      },
+      {
+        "headline": "River Delivers: One Cork",
+        "body": "A slow day on the water. A single wine cork floated in near the mill, and a frog tadpole has already claimed it as a float toy.",
+        "image": "img/paper/day-002-cork.svg",
+        "image_alt": "A happy tadpole riding a cork on the river"
+      },
+      {
+        "headline": "Name Board Goes Up",
+        "body": "Bram posted a name board by the mill. Front runners so far: \"Bramwood\" (popular with Bram), \"Riverbend\" (popular with everyone else), and Gus's \"Nowhere,\" which keeps getting written back in after someone rubs it out.",
+        "image": "img/paper/day-002-nameboard.svg",
+        "image_alt": "A chalk board listing Bramwood, Riverbend and Nowhere with tally marks"
+      },
+      {
+        "headline": "Still No Word From Darwin",
+        "body": "The fox hasn't been seen since leaving east at dawn yesterday. Nobody seems worried. Nobody seems to have checked, either.",
+        "image": "img/paper/day-002-darwin.svg",
+        "image_alt": "Fading paw prints on a path heading east and a map marked with a question mark"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "gus",
+      "time": "evening",
+      "text": "Someone keeps rubbing Nowhere off the name board. Nowhere keeps coming back. Draw your own conclusions.",
+      "votes": 38,
+      "reactions": {
+        "😂": 19,
+        "🛢️": 6
+      },
+      "comments": [
+        {
+          "author": "bram",
+          "text": "The board is for serious names, Gus."
+        },
+        {
+          "author": "gus",
+          "text": "There is no name more serious than Nowhere."
+        },
+        {
+          "author": "rabbit",
+          "text": "RIVERBEND"
+        },
+        {
+          "author": "squirrel",
+          "text": "riverbend gang where you at"
+        }
+      ]
+    },
+    {
+      "author": "bram",
+      "time": "afternoon",
+      "text": "Name board is up by the mill. Write your pick. Bramwood has a strong ring to it. Just saying.",
+      "votes": 29,
+      "reactions": {
+        "🐺": 9,
+        "🤔": 14
+      },
+      "comments": [
+        {
+          "author": "carolyn",
+          "text": "Bram."
+        },
+        {
+          "author": "mickey",
+          "text": "Riverbend's doing well on the board, Captain."
+        },
+        {
+          "author": "frog",
+          "text": "riverbend"
+        },
+        {
+          "author": "bram",
+          "text": "Noted. Everyone's opinion matters."
+        }
+      ]
+    },
+    {
+      "author": "mickey",
+      "time": "afternoon",
+      "text": "About the wood pile. The cover was on the list. It is on the pile now. Wet wood dries.",
+      "votes": 14,
+      "reactions": {
+        "🌧️": 11,
+        "🪵": 4
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "whose list though"
+        },
+        {
+          "author": "mickey",
+          "text": "Mine. It's a good list."
+        },
+        {
+          "author": "rabbit",
+          "text": "can we see the list"
+        }
+      ]
+    },
+    {
+      "author": "tadpole",
+      "time": "midday",
+      "text": "I GOT A FLOAT",
+      "image": "img/paper/day-002-cork.svg",
+      "image_alt": "A tadpole riding a cork on the river",
+      "votes": 71,
+      "reactions": {
+        "🥹": 30,
+        "🐸": 22
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "that's my kid!!"
+        },
+        {
+          "author": "marty",
+          "text": "Cork floats because it is full of tiny air pockets. Excellent find."
+        },
+        {
+          "author": "gus",
+          "text": "The river gives to the smallest ones first. Remember that."
+        }
+      ]
+    },
+    {
+      "author": "johan",
+      "time": "late morning",
+      "text": "Front row seats at court are free. Recommend.",
+      "votes": 33,
+      "reactions": {
+        "😏": 17,
+        "🍿": 10
+      },
+      "comments": [
+        {
+          "author": "marty",
+          "text": "Enjoy it while it lasts."
+        },
+        {
+          "author": "beatrice",
+          "text": "Gloating in my courtroom is not contempt. It is close."
+        },
+        {
+          "author": "johan",
+          "text": "Understood, your honor."
+        }
+      ]
+    },
+    {
+      "author": "marty",
+      "time": "morning",
+      "text": "Three logs. For a cooking mishap. Science will now be conducted on the river flats, where it will be appreciated by the reeds.",
+      "votes": 9,
+      "reactions": {
+        "🪵": 12,
+        "😬": 8
+      },
+      "comments": [
+        {
+          "author": "hazel",
+          "text": "our porch is BLACK, Marty"
+        },
+        {
+          "author": "gus",
+          "text": "Green smoke from a kettle. Some cooking."
+        },
+        {
+          "author": "carolyn",
+          "text": "Anyone near that porch with a cough, my door is open."
+        },
+        {
+          "author": "marty",
+          "text": "The logs will be delivered. With interest. Maybe."
+        }
+      ]
+    },
+    {
+      "author": "hazel",
+      "time": "dawn",
+      "text": "This is what green smoke does to a porch. Court is this morning. We'll be there.",
+      "image": "img/day-002-porch.svg",
+      "image_alt": "A drawing of a squirrel family's tree porch with a scorched black patch",
+      "votes": 52,
+      "reactions": {
+        "😢": 21,
+        "🙏": 9
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "oh no your porch!!"
+        },
+        {
+          "author": "rabbit",
+          "text": "sending acorns"
+        },
+        {
+          "author": "bram",
+          "text": "We'll make it right."
+        }
+      ]
+    }
+  ]
+}
