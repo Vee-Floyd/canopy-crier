@@ -110,5 +110,13 @@
     "role": "Townsfolk",
     "avatar": "avatars/skunk.svg",
     "named": false
+  },
+  "young_rabbit": {
+    "name": "a young rabbit",
+    "handle": "little_lop",
+    "species": "rabbit",
+    "role": "Townsfolk",
+    "avatar": "avatars/rabbit.svg",
+    "named": false
   }
 }

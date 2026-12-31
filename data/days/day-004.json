@@ -1,0 +1,192 @@
+{
+  "day": 4,
+  "season": "Early Spring",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Sparks Hit the Lumber Yard",
+        "body": "It took one day. A shower of sparks from Marty's new workshop drifted into Johan's lumber yard this afternoon and lit a stack of tower boards. Bucket lines of frogs had it out in minutes, but Johan lost a good pile of planks and half the rope that came down the river yesterday. Johan said nothing. He just stood there, which witnesses agree was worse. Marty called it \"a variable I hadn't accounted for.\"",
+        "image": "img/paper/day-004-fire.svg",
+        "image_alt": "Burnt planks smoking in the lumber yard while frogs carry buckets"
+      },
+      {
+        "headline": "Beatrice Calls a Jury, Gets Two",
+        "body": "Judge Beatrice has taken Johan v. Marty and, for the first time, asked for a jury of six. Two critters signed up: the skunk and a tadpole, who may have thought it was a swimming club. The case is on hold until four more volunteers appear.",
+        "image": "img/paper/day-004-jury.svg",
+        "image_alt": "A jury box with six seats, a skunk and a tadpole in two of them and question marks in the rest"
+      },
+      {
+        "headline": "Mill Wheel Jammed",
+        "body": "A wad of human fishing line wrapped itself around the mill wheel overnight and stopped it until noon. That was the river's only delivery today.",
+        "image": "img/paper/day-004-mill.svg",
+        "image_alt": "The mill wheel tangled in fishing line"
+      },
+      {
+        "headline": "Gus Calls the Fire an Omen",
+        "body": "The badger watched the smoke from his barrel and told the crowd it meant \"the town is building on ash.\" A young rabbit who has been sitting near his barrel the last few mornings asked what that meant. Gus told her to go find her own barrel. She left.",
+        "image": "img/paper/day-004-omen.svg",
+        "image_alt": "Gus in his barrel watching smoke while a small rabbit walks away"
+      },
+      {
+        "headline": "Darwin's Leg: \"Tripped\"",
+        "body": "Carolyn looked at the fox's leg and called it a bad twist. Darwin says he tripped. Carolyn says she's seen tripped, and this isn't it. He's on rest for a few days.",
+        "image": "img/paper/day-004-darwin.svg",
+        "image_alt": "Darwin resting with a bandaged leg while Carolyn looks on"
+      },
+      {
+        "headline": "Weather",
+        "body": "Grey and chilly all day.",
+        "image": "img/paper/day-004-weather.svg",
+        "image_alt": "Grey clouds over a chilly town"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "young_rabbit",
+      "time": "evening",
+      "text": "went to sit by the barrel again. he said go find my own barrel. i don't have a barrel",
+      "votes": 64,
+      "reactions": {
+        "🥺": 31,
+        "🫂": 18
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "you can sit by the mill with us anytime"
+        },
+        {
+          "author": "carolyn",
+          "text": "There's a seat by the herb shelf at the clinic. Come by tomorrow."
+        },
+        {
+          "author": "squirrel",
+          "text": "barrels are overrated anyway"
+        }
+      ]
+    },
+    {
+      "author": "frog",
+      "time": "evening",
+      "text": "Marty on the fire: \"a variable I hadn't accounted for.\" Buddy. The variable was FIRE.",
+      "votes": 88,
+      "reactions": {
+        "😂": 40,
+        "🔥": 22
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "variable lmao"
+        },
+        {
+          "author": "gus",
+          "text": "Ash is not a variable. Ash is a message."
+        },
+        {
+          "author": "marty",
+          "text": "Fire is a well-understood variable. This was a different one. It was more complicated than fire."
+        },
+        {
+          "author": "rabbit",
+          "text": "it was fire marty"
+        }
+      ]
+    },
+    {
+      "author": "tadpole",
+      "time": "afternoon",
+      "text": "I AM ON A JURY!!! what is a jury",
+      "votes": 57,
+      "reactions": {
+        "🐸": 24,
+        "⚖️": 9
+      },
+      "comments": [
+        {
+          "author": "skunk",
+          "text": "it's like a swimming club but you sit still"
+        },
+        {
+          "author": "beatrice",
+          "text": "Thank you both for volunteering. Four seats are still open. Anyone?"
+        },
+        {
+          "author": "frog",
+          "text": "so proud of you kid"
+        }
+      ]
+    },
+    {
+      "author": "carolyn",
+      "time": "afternoon",
+      "text": "Darwin says he tripped. I have seen tripped. Rest for a few days, and no arguing with me.",
+      "votes": 40,
+      "reactions": {
+        "🩹": 15,
+        "🦊": 8
+      },
+      "comments": [
+        {
+          "author": "darwin",
+          "text": "I tripped."
+        },
+        {
+          "author": "bram",
+          "text": "Rest up. The maps can wait."
+        },
+        {
+          "author": "rabbit",
+          "text": "what did he trip on though"
+        }
+      ]
+    },
+    {
+      "author": "frog",
+      "time": "afternoon",
+      "text": "Bucket line had the yard fire out in minutes. Shoutout to every frog who showed up.",
+      "image": "img/paper/day-004-fire.svg",
+      "image_alt": "Burnt planks smoking in the lumber yard while frogs carry buckets",
+      "votes": 73,
+      "reactions": {
+        "💪": 26,
+        "🪣": 19
+      },
+      "comments": [
+        {
+          "author": "bram",
+          "text": "Proud of every one of you."
+        },
+        {
+          "author": "rabbit",
+          "text": "johan just standing there was the scariest part"
+        },
+        {
+          "author": "mickey",
+          "text": "Lost planks and rope are logged. We'll count what's left."
+        }
+      ]
+    },
+    {
+      "author": "squirrel",
+      "time": "midday",
+      "text": "mill wheel stopped till noon because of a wad of fishing line. no flour, no patience",
+      "votes": 21,
+      "reactions": {
+        "😩": 9,
+        "🎣": 5
+      },
+      "comments": [
+        {
+          "author": "mickey",
+          "text": "Wheel is running again. Line has been cut out."
+        },
+        {
+          "author": "rabbit",
+          "text": "the river giveth fishing line and taketh away the flour"
+        }
+      ]
+    }
+  ]
+}
