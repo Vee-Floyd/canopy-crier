@@ -1,0 +1,121 @@
+(function () {
+  "use strict";
+  var app = document.getElementById("app");
+  var cache = { cast: null, days: null, issues: {} };
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function pad(n) { return ("00" + n).slice(-3); }
+  function getJSON(url) {
+    return fetch(url, { cache: "no-cache" }).then(function (r) {
+      if (!r.ok) throw new Error(url + " " + r.status);
+      return r.json();
+    });
+  }
+  function loadCast() {
+    return cache.cast ? Promise.resolve(cache.cast) : getJSON("data/cast.json").then(function (c) { return (cache.cast = c); });
+  }
+  function loadDays() {
+    return cache.days ? Promise.resolve(cache.days) : getJSON("data/days.json").then(function (d) {
+      return (cache.days = d.days.slice().sort(function (a, b) { return b - a; }));
+    });
+  }
+  function loadIssue(n) {
+    if (cache.issues[n]) return Promise.resolve(cache.issues[n]);
+    return getJSON("data/days/day-" + pad(n) + ".json").then(function (d) { return (cache.issues[n] = d); });
+  }
+  function loadAll() {
+    return Promise.all([loadCast(), loadDays()]).then(function (r) {
+      return Promise.all(r[1].map(loadIssue)).then(function (issues) { return { cast: r[0], days: r[1], issues: issues }; });
+    });
+  }
+  function person(cast, id) {
+    return cast[id] || { name: id, handle: id, avatar: "avatars/townsfolk.svg", species: "", role: "" };
+  }
+
+  function renderPaper(data, n) {
+    var days = data.days;
+    if (!days.length) { app.innerHTML = '<p class="empty">No issues yet.</p>'; return; }
+    if (!n || days.indexOf(n) < 0) n = days[0];
+    var issue = data.issues[days.indexOf(n)];
+    var s = issue.paper.stories || [];
+    var lead = s[0], rest = s.slice(1);
+    var idx = days.indexOf(n);
+    var newer = idx > 0 ? days[idx - 1] : null, older = idx < days.length - 1 ? days[idx + 1] : null;
+    var h = '<article class="newspaper"><div class="masthead"><h1>The Canopy Crier</h1>' +
+      '<div class="tag">All the news that floats down the river</div></div>' +
+      '<div class="dateline"><span>Day ' + esc(issue.day) + '</span><span>' + esc(issue.season) + '</span><span>One acorn</span></div>';
+    if (lead) h += '<section class="lead"><h2>' + esc(lead.headline) + '</h2><p>' + esc(lead.body) + '</p></section>';
+    h += '<div class="cols">' + rest.map(function (st) {
+      return '<section class="story"><h3>' + esc(st.headline) + '</h3><p>' + esc(st.body) + '</p></section>';
+    }).join("") + '</div></article>';
+    h += '<div class="issue-nav"><span>' + (older ? '<a href="#/paper/' + older + '">&larr; Day ' + older + '</a>' : '') + '</span>' +
+      '<span>' + (newer ? '<a href="#/paper/' + newer + '">Day ' + newer + ' &rarr;</a>' : '') + '</span></div>';
+    h += '<section class="archive"><h2>Every issue</h2><ul>' + days.map(function (d, i) {
+      var is = data.issues[i], first = (is.paper.stories || [])[0];
+      return '<li><a href="#/paper/' + d + '"' + (d === n ? ' class="on"' : '') + '><span class="num">Day ' + d +
+        '</span><span class="hl">' + esc(is.season) + (first ? ': ' + esc(first.headline) : '') + '</span></a></li>';
+    }).join("") + '</ul></section>';
+    app.innerHTML = h;
+  }
+
+  function commentHTML(cast, c) {
+    var p = person(cast, c.author);
+    var h = '<div class="comment"><img class="avatar sm" src="' + esc(p.avatar) + '" alt="' + esc(p.name) + '">' +
+      '<div class="bubble"><b>' + esc(p.handle) + '</b><span>' + esc(c.text) + '</span></div></div>';
+    if (c.replies && c.replies.length) h += '<div class="replies">' + c.replies.map(function (r) { return commentHTML(cast, r); }).join("") + '</div>';
+    return h;
+  }
+
+  function renderFeed(data) {
+    var cast = data.cast;
+    if (!data.days.length) { app.innerHTML = '<p class="empty">Nothing posted yet.</p>'; return; }
+    app.innerHTML = data.days.map(function (d, i) {
+      var is = data.issues[i];
+      return '<div class="day-divider">Day ' + esc(d) + ' &middot; ' + esc(is.season) + '</div>' + (is.feed || []).map(function (post) {
+        var p = person(cast, post.author);
+        var reacts = Object.keys(post.reactions || {}).map(function (k) {
+          return '<span class="react">' + esc(k) + ' ' + esc(post.reactions[k]) + '</span>';
+        }).join("");
+        return '<article class="post"><div class="post-head"><img class="avatar" src="' + esc(p.avatar) + '" alt="' + esc(p.name) + '">' +
+          '<div class="who"><b>' + esc(p.name) + '</b><span>@' + esc(p.handle) + ' &middot; Day ' + esc(d) + ', ' + esc(post.time || "") + '</span></div></div>' +
+          '<div class="post-text">' + esc(post.text) + '</div>' +
+          (post.image ? '<img class="post-img" src="' + esc(post.image) + '" alt="' + esc(post.image_alt || "") + '">' : '') +
+          '<div class="post-bar"><span class="votes"><span class="up">&#9650;</span>' + esc(post.votes || 0) + '</span>' + reacts +
+          '<span class="react">&#128172; ' + countComments(post.comments) + '</span></div>' +
+          ((post.comments && post.comments.length) ? '<div class="comments">' + post.comments.map(function (c) { return commentHTML(cast, c); }).join("") + '</div>' : '') +
+          '</article>';
+      }).join("");
+    }).join("");
+  }
+  function countComments(list) {
+    return (list || []).reduce(function (n, c) { return n + 1 + countComments(c.replies); }, 0);
+  }
+
+  function renderCast(cast) {
+    var ids = Object.keys(cast).filter(function (k) { return cast[k].named; });
+    app.innerHTML = '<div class="cast-grid">' + ids.map(function (k) {
+      var p = cast[k];
+      return '<div class="cast-card"><img src="' + esc(p.avatar) + '" alt="' + esc(p.name) + '"><h3>' + esc(p.name) +
+        '</h3><div class="sp">' + esc(p.species) + '</div><div class="role">' + esc(p.role) + '</div><div class="handle">@' + esc(p.handle) + '</div></div>';
+    }).join("") + '</div>';
+  }
+
+  function route() {
+    var parts = (location.hash || "#/paper").replace(/^#\/?/, "").split("/");
+    var tab = parts[0] || "paper";
+    Array.prototype.forEach.call(document.querySelectorAll(".tabs a"), function (a) {
+      a.classList.toggle("on", a.getAttribute("data-tab") === tab);
+    });
+    window.scrollTo(0, 0);
+    var p = tab === "cast" ? loadCast().then(renderCast) : loadAll().then(function (data) {
+      if (tab === "feed") renderFeed(data); else renderPaper(data, parseInt(parts[1], 10));
+    });
+    p.catch(function (e) { app.innerHTML = '<p class="empty">Could not load the town news. ' + esc(e.message) + '</p>'; });
+  }
+  window.addEventListener("hashchange", route);
+  route();
+})();
