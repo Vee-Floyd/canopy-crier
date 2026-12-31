@@ -102,5 +102,13 @@
     "role": "Townsfolk",
     "avatar": "avatars/tadpole.svg",
     "named": false
+  },
+  "skunk": {
+    "name": "a skunk",
+    "handle": "skunk_of_the_glade",
+    "species": "skunk",
+    "role": "Townsfolk",
+    "avatar": "avatars/skunk.svg",
+    "named": false
   }
 }

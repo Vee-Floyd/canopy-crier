@@ -1,0 +1,200 @@
+{
+  "day": 3,
+  "season": "Early Spring",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Sun Returns, Wood Pile Steams Dry",
+        "body": "Clear skies and a warm breeze. The soaked half of the wood pile spent the day steaming in the sun. It's still only fair, but nobody's losing more of it. Mickey has put a cover on it, and has asked that this be noted.",
+        "image": "img/paper/day-003-sun.svg",
+        "image_alt": "A covered wood pile steaming in the sun, with a sign that says Noted"
+      },
+      {
+        "headline": "Marty Moves to the Flats",
+        "body": "The raven hauled his workshop down to the river flats this morning, as ordered. His new spot sits right beside Johan's lumber yard, which neither of them seems happy about. Marty paid his three-log fine to the Hazels by noon. Asked where the logs came from, he said \"science.\"",
+        "image": "img/paper/day-003-flats.svg",
+        "image_alt": "Marty's new workshop and Johan's lumber yard side by side on the river flats, with a fence between"
+      },
+      {
+        "headline": "Name Board Turns Ugly",
+        "body": "What started as friendly chalk turned into a shoving match when rabbits backing \"Riverbend\" caught two squirrels rubbing it out. Captain Bram broke it up, then was overheard calling Riverbend \"a name for a puddle.\" Several Riverbend supporters have stopped waving at him. \"Nowhere\" is, somehow, still on the board.",
+        "image": "img/paper/day-003-scuffle.svg",
+        "image_alt": "The name board with Riverbend half rubbed out and a dust cloud of rabbit ears and a squirrel tail beside it"
+      },
+      {
+        "headline": "Carolyn's Spring Tonic",
+        "body": "The healer handed out free spring tonic from her clinic door, one cup per critter, no refusals accepted. Reviews were mixed. The skunk called it \"bracing.\" A rabbit called it \"pond with regrets.\"",
+        "image": "img/paper/day-003-tonic.svg",
+        "image_alt": "A steaming cup of green tonic beside the clinic door"
+      },
+      {
+        "headline": "River Delivers: A Coil of Rope",
+        "body": "A good length of human rope floated in near the mill. Johan claimed it for the tower before anyone else could ask.",
+        "image": "img/paper/day-003-rope.svg",
+        "image_alt": "A coil of rope on the riverbank"
+      },
+      {
+        "headline": "Darwin Limps Home",
+        "body": "The fox came back after dark, limping, with his map half soaked. He wouldn't say what happened, and went straight to his den.",
+        "image": "img/paper/day-003-darwin.svg",
+        "image_alt": "A fox limping home under the moon with a damp map"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "frog",
+      "time": "night",
+      "text": "Fox is back. Limping. Map looked soaked. Went straight into his den without a word. Hope he's ok.",
+      "votes": 44,
+      "reactions": {
+        "🦊": 16,
+        "🙏": 12
+      },
+      "comments": [
+        {
+          "author": "carolyn",
+          "text": "Darwin, come by the clinic tomorrow. That is not a request."
+        },
+        {
+          "author": "rabbit",
+          "text": "glad he's home at least"
+        },
+        {
+          "author": "gus",
+          "text": "The fox walks out alone and walks home alone. He'll talk when he talks."
+        }
+      ]
+    },
+    {
+      "author": "johan",
+      "time": "evening",
+      "text": "River sent rope. Tower thanks the river.",
+      "image": "img/paper/day-003-rope.svg",
+      "image_alt": "A coil of rope on the riverbank",
+      "votes": 31,
+      "reactions": {
+        "🪢": 9,
+        "🏗️": 8
+      },
+      "comments": [
+        {
+          "author": "mickey",
+          "text": "Logged in the stores book. Tower use only?"
+        },
+        {
+          "author": "johan",
+          "text": "Tower use only."
+        },
+        {
+          "author": "marty",
+          "text": "Rope. For a very tall stick. Wonderful."
+        }
+      ]
+    },
+    {
+      "author": "rabbit",
+      "time": "afternoon",
+      "text": "\"A name for a puddle.\" Riverbend is a GREAT name. Not waving anymore, Captain.",
+      "votes": 58,
+      "reactions": {
+        "🌊": 21,
+        "😤": 17
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "we were just tidying the board"
+        },
+        {
+          "author": "rabbit",
+          "text": "you were tidying OUR NAME off it"
+        },
+        {
+          "author": "frog",
+          "text": "puddle is a strong word"
+        },
+        {
+          "author": "gus",
+          "text": "Nowhere has never called anything a puddle. Just saying."
+        }
+      ]
+    },
+    {
+      "author": "skunk",
+      "time": "afternoon",
+      "text": "Carolyn's spring tonic review: bracing. Would be made to drink again.",
+      "votes": 26,
+      "reactions": {
+        "🍵": 11,
+        "😖": 14
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "pond with regrets"
+        },
+        {
+          "author": "carolyn",
+          "text": "If you can taste it, it's working."
+        },
+        {
+          "author": "bram",
+          "text": "Drank mine. Feel like a new wolf."
+        }
+      ]
+    },
+    {
+      "author": "marty",
+      "time": "morning",
+      "text": "New lab on the river flats. Fresh air, river view, and a neighbor who hammers at dawn.",
+      "votes": 19,
+      "reactions": {
+        "🔬": 7,
+        "🔨": 10
+      },
+      "comments": [
+        {
+          "author": "johan",
+          "text": "Neighbor was here first."
+        },
+        {
+          "author": "hazel",
+          "text": "logs received. thank you Marty"
+        },
+        {
+          "author": "mickey",
+          "text": "Where did the logs come from?"
+        },
+        {
+          "author": "marty",
+          "text": "Science."
+        }
+      ]
+    },
+    {
+      "author": "mickey",
+      "time": "morning",
+      "text": "Wood pile cover is ON. Please note the cover.",
+      "votes": 36,
+      "reactions": {
+        "✅": 18,
+        "🪵": 6
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "noted"
+        },
+        {
+          "author": "bram",
+          "text": "Noted, old friend."
+        },
+        {
+          "author": "squirrel",
+          "text": "the cover looks great mickey"
+        }
+      ]
+    }
+  ]
+}
