@@ -1,0 +1,201 @@
+{
+  "day": 6,
+  "season": "Early Spring",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Marty Lights Up the Flats",
+        "body": "At dusk, a steady blue glow rose from inside a glass jar on Marty's workbench, and it stayed lit for over an hour. Nearly the whole town walked down to the flats to see it. Marty built it from the tin kettle, a coil of wire and today's river find, and he will not say how it works. \"Lightning,\" he told the crowd, \"is just a matter of asking nicely.\" Johan watched from his lumber yard and went inside early.",
+        "image": "img/paper/day-006-glow.svg",
+        "image_alt": "A glass jar glowing bright blue on Marty's workbench at dusk, with a crowd of critters watching"
+      },
+      {
+        "headline": "\"Lantern Hollow\" Takes the Lead",
+        "body": "By midnight, someone had chalked LANTERN HOLLOW across the whole top of the name board, and by morning it had more marks than everything else combined. The vote is tomorrow. Captain Bram called the new name \"a fad.\" \"Bramwood\" is in third. \"Nowhere\" is still on the board.",
+        "image": "img/paper/day-006-board.svg",
+        "image_alt": "The name board with LANTERN HOLLOW chalked across the top and a long row of tally marks"
+      },
+      {
+        "headline": "River Delivers: A Big Glass Jar",
+        "body": "A large human jar with a working lid washed up at the mill this morning. Carolyn asked for it for her medicines. Marty asked for it for \"something important.\" Mickey gave it to Marty. By evening, everyone understood why.",
+        "image": "img/paper/day-006-jar.svg",
+        "image_alt": "A big empty glass jar on the riverbank with a mouse and a raven on either side"
+      },
+      {
+        "headline": "Darwin's Map Found in the Square",
+        "body": "The fox's map was found spread open in the middle of the town square this morning, with a dozen critters reading it. Someone took it from his den while he slept. Darwin limped out, rolled it up, and told the crowd that the next one who touches his things will \"learn what the forest is for.\" Nobody has owned up.",
+        "image": "img/paper/day-006-map.svg",
+        "image_alt": "Darwin's map spread open in the square with critters gathered around it"
+      },
+      {
+        "headline": "Frost Wilts the Wildflowers",
+        "body": "A hard frost overnight killed off most of the blooms from Day 5. The rabbits are in mourning.",
+        "image": "img/paper/day-006-frost.svg",
+        "image_alt": "Wilted purple flowers under frost, with a sad rabbit lying among them"
+      },
+      {
+        "headline": "Green Spots After the Tonic",
+        "body": "A frog came down with bright green spots after Carolyn's new \"stronger\" tonic. They faded by supper. Carolyn says it means the tonic is working. The frog is not convinced.",
+        "image": "img/paper/day-006-spots.svg",
+        "image_alt": "A frog covered in bright green spots next to a cup labeled Stronger"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "frog",
+      "time": "night",
+      "text": "Darwin just now: \"the next one who touches my things will learn what the forest is for.\" Okay then.",
+      "votes": 82,
+      "reactions": {
+        "😳": 34,
+        "🦊": 19
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "who even took it"
+        },
+        {
+          "author": "squirrel",
+          "text": "not me!!"
+        },
+        {
+          "author": "gus",
+          "text": "The forest is for many things. Mostly trees. Some lessons."
+        }
+      ]
+    },
+    {
+      "author": "carolyn",
+      "time": "evening",
+      "text": "For the record, I asked for that jar first. For medicine. Some of us heal critters.",
+      "votes": 45,
+      "reactions": {
+        "😬": 17,
+        "🫙": 12
+      },
+      "comments": [
+        {
+          "author": "marty",
+          "text": "Some of us make light."
+        },
+        {
+          "author": "mickey",
+          "text": "It went where I thought it would do the most good. Sorry, Carolyn."
+        },
+        {
+          "author": "tadpole",
+          "text": "the jar is SO pretty though"
+        }
+      ]
+    },
+    {
+      "author": "squirrel",
+      "time": "dusk",
+      "text": "THE FLATS RIGHT NOW",
+      "image": "img/paper/day-006-glow.svg",
+      "image_alt": "A glass jar glowing bright blue at dusk with a crowd watching",
+      "votes": 203,
+      "reactions": {
+        "💙": 88,
+        "⚡": 61,
+        "😱": 30
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "how is it DOING that"
+        },
+        {
+          "author": "marty",
+          "text": "Asking nicely."
+        },
+        {
+          "author": "young_rabbit",
+          "text": "i'm scared and i love it"
+        },
+        {
+          "author": "skunk",
+          "text": "johan went inside early lol"
+        }
+      ]
+    },
+    {
+      "author": "frog",
+      "time": "evening",
+      "text": "Vote LANTERN HOLLOW tomorrow. We have a lantern. We are in a hollow. It's right there.",
+      "votes": 156,
+      "reactions": {
+        "🏮": 64,
+        "🗳️": 31
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "riverbend fans... we have to admit it"
+        },
+        {
+          "author": "bram",
+          "text": "Lantern Hollow is a fad. A town's name should last."
+        },
+        {
+          "author": "gus",
+          "text": "Nowhere remains available."
+        }
+      ]
+    },
+    {
+      "author": "spotted_frog",
+      "time": "afternoon",
+      "text": "tried the new STRONGER tonic. got bright green spots. greener than normal. extra green",
+      "image": "img/paper/day-006-spots.svg",
+      "image_alt": "A frog covered in bright green spots",
+      "votes": 91,
+      "reactions": {
+        "🤢": 33,
+        "🟢": 27
+      },
+      "comments": [
+        {
+          "author": "carolyn",
+          "text": "That means it's working."
+        },
+        {
+          "author": "spotted_frog",
+          "text": "they're gone now. still not convinced"
+        },
+        {
+          "author": "frog_mom",
+          "text": "keeping my kids away from that cup"
+        }
+      ]
+    },
+    {
+      "author": "rabbit",
+      "time": "morning",
+      "text": "frost got the wildflowers overnight. moment of silence please",
+      "image": "img/paper/day-006-frost.svg",
+      "image_alt": "Wilted flowers under frost with a sad rabbit",
+      "votes": 64,
+      "reactions": {
+        "😭": 29,
+        "🌸": 14
+      },
+      "comments": [
+        {
+          "author": "young_rabbit",
+          "text": "they were so nice"
+        },
+        {
+          "author": "squirrel",
+          "text": "gone too soon"
+        },
+        {
+          "author": "frog",
+          "text": "they'll be back. spring always comes back"
+        }
+      ]
+    }
+  ]
+}

@@ -134,5 +134,13 @@
     "role": "Townsfolk",
     "avatar": "avatars/raccoon.svg",
     "named": false
+  },
+  "spotted_frog": {
+    "name": "a spotted frog",
+    "handle": "formerly_plain_frog",
+    "species": "frog",
+    "role": "Townsfolk",
+    "avatar": "avatars/townsfolk.svg",
+    "named": false
   }
 }
