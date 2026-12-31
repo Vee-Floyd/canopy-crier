@@ -1,0 +1,210 @@
+{
+  "day": 5,
+  "season": "Early Spring",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Mickey Spots Lost Froglet From the Sky",
+        "body": "A young frog wandered off from the mill this morning and wasn't missed until lunch. Mickey took to the air, found him two bends downriver sitting on a log, and circled overhead until the search party arrived. The froglet says he was \"exploring.\" His mother says he is grounded until summer. At dusk Captain Bram thanked \"my second in command, whose sharp eyes serve this town.\" Mickey was not asked to say anything.",
+        "image": "img/paper/day-005-froglet.svg",
+        "image_alt": "An eagle circling over a small frog sitting on a log in the river"
+      },
+      {
+        "headline": "Council Grants Johan Six Logs",
+        "body": "Johan asked the council to replace the tower planks lost in the fire, and the vote went his way. Bram called the tower \"the crown of our future kingdom.\" Mickey released six logs from stores, noting that the town pile is now \"fair, leaning thin.\" Marty did not attend.",
+        "image": "img/paper/day-005-logs.svg",
+        "image_alt": "A stack of six logs with a small crown drawn above it"
+      },
+      {
+        "headline": "First Wildflowers",
+        "body": "Warm sun all day, and the first purple blooms are up along the riverbank. Half the rabbits spent the afternoon lying in them.",
+        "image": "img/paper/day-005-flowers.svg",
+        "image_alt": "Two rabbits lying in a field of purple wildflowers"
+      },
+      {
+        "headline": "Muddy River, Empty Nets",
+        "body": "Rain somewhere upstream turned the river brown. Nothing useful floated down, and the fishing crews came home with nothing. The pantry is still full, for now.",
+        "image": "img/paper/day-005-muddy.svg",
+        "image_alt": "A brown river and an empty fishing net on the bank"
+      },
+      {
+        "headline": "Jury Box Still Two Short of Half",
+        "body": "Judge Beatrice went door to door looking for jurors. She collected eleven excuses and one raccoon, who signed up and then unsigned twenty minutes later. Johan v. Marty stays on hold.",
+        "image": "img/paper/day-005-jury.svg",
+        "image_alt": "A jury box with two filled seats and a raccoon walking away"
+      },
+      {
+        "headline": "Gus Naps Through a Visitor",
+        "body": "The young rabbit Gus sent away came back to his barrel this morning and sat there until noon. Gus appeared to be asleep the whole time. Several passersby say his eyes were open.",
+        "image": "img/paper/day-005-barrel.svg",
+        "image_alt": "Gus in his barrel with open eyes while a young rabbit sits nearby"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "young_rabbit",
+      "time": "evening",
+      "text": "sat by the barrel till noon. he was asleep. i think. his eyes were open",
+      "votes": 77,
+      "reactions": {
+        "🥹": 28,
+        "👀": 20
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "that's still progress kid"
+        },
+        {
+          "author": "squirrel",
+          "text": "same time tomorrow?"
+        },
+        {
+          "author": "young_rabbit",
+          "text": "maybe"
+        }
+      ]
+    },
+    {
+      "author": "bram",
+      "time": "dusk",
+      "text": "Six logs for the tower, the crown of our future kingdom. And thank you to my second in command, whose sharp eyes serve this town.",
+      "votes": 48,
+      "reactions": {
+        "👑": 15,
+        "🐺": 11,
+        "🤨": 13
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "kingdom??"
+        },
+        {
+          "author": "rabbit",
+          "text": "Riverbend Kingdom has a nice ring to it"
+        },
+        {
+          "author": "johan",
+          "text": "Thank you, council."
+        }
+      ]
+    },
+    {
+      "author": "raccoon",
+      "time": "afternoon",
+      "text": "Signed up for jury. Read the part where it could take weeks. Unsigned. No regrets.",
+      "votes": 39,
+      "reactions": {
+        "😂": 18,
+        "🦝": 7
+      },
+      "comments": [
+        {
+          "author": "tadpole",
+          "text": "noooo come back"
+        },
+        {
+          "author": "skunk",
+          "text": "coward (affectionate)"
+        },
+        {
+          "author": "beatrice",
+          "text": "The offer stands. Four seats."
+        }
+      ]
+    },
+    {
+      "author": "rabbit",
+      "time": "afternoon",
+      "text": "lying in the wildflowers. do not contact me",
+      "image": "img/paper/day-005-flowers.svg",
+      "image_alt": "Two rabbits lying in purple wildflowers",
+      "votes": 61,
+      "reactions": {
+        "🌸": 29,
+        "😌": 17
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "jealous"
+        },
+        {
+          "author": "carolyn",
+          "text": "Check for ticks after."
+        },
+        {
+          "author": "rabbit",
+          "text": "you said do not contact me"
+        }
+      ]
+    },
+    {
+      "author": "frog",
+      "time": "afternoon",
+      "text": "River's brown as tea today. Nets came up empty. Not a fish, not a spoon, not even a cork.",
+      "votes": 18,
+      "reactions": {
+        "🎣": 6,
+        "😩": 8
+      },
+      "comments": [
+        {
+          "author": "mickey",
+          "text": "Pantry is still full. We're fine for now."
+        },
+        {
+          "author": "gus",
+          "text": "The river is thinking."
+        }
+      ]
+    },
+    {
+      "author": "mickey",
+      "time": "midday",
+      "text": "Two bends downriver, on a log. He's fine.",
+      "image": "img/paper/day-005-froglet.svg",
+      "image_alt": "An eagle circling over a small frog on a log in the river",
+      "votes": 94,
+      "reactions": {
+        "🦅": 33,
+        "🙏": 21
+      },
+      "comments": [
+        {
+          "author": "frog_mom",
+          "text": "THANK YOU MICKEY. he is grounded until summer"
+        },
+        {
+          "author": "squirrel",
+          "text": "hero behavior"
+        },
+        {
+          "author": "frog",
+          "text": "best eyes in town"
+        }
+      ]
+    },
+    {
+      "author": "frog_mom",
+      "time": "late morning",
+      "text": "has anyone seen my youngest?? he was by the mill an hour ago",
+      "votes": 30,
+      "reactions": {
+        "😟": 14
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "checking the reeds now"
+        },
+        {
+          "author": "mickey",
+          "text": "Going up."
+        }
+      ]
+    }
+  ]
+}

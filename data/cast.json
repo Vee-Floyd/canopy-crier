@@ -118,5 +118,21 @@
     "role": "Townsfolk",
     "avatar": "avatars/rabbit.svg",
     "named": false
+  },
+  "frog_mom": {
+    "name": "a frog mom",
+    "handle": "mill_pond_mama",
+    "species": "frog",
+    "role": "Townsfolk",
+    "avatar": "avatars/townsfolk.svg",
+    "named": false
+  },
+  "raccoon": {
+    "name": "the raccoon",
+    "handle": "raccoon_after_dark",
+    "species": "raccoon",
+    "role": "Townsfolk",
+    "avatar": "avatars/raccoon.svg",
+    "named": false
   }
 }
