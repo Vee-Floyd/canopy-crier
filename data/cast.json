@@ -182,5 +182,21 @@
     "role": "Townsfolk",
     "avatar": "avatars/townsfolk.svg",
     "named": false
+  },
+  "mice": {
+    "name": "the branch mice",
+    "handle": "branch_mice",
+    "species": "mouse",
+    "role": "Townsfolk",
+    "avatar": "avatars/mouse.svg",
+    "named": false
+  },
+  "sparrow": {
+    "name": "a sparrow",
+    "handle": "lap_around_the_mill",
+    "species": "sparrow",
+    "role": "Townsfolk",
+    "avatar": "avatars/sparrow.svg",
+    "named": false
   }
 }

@@ -1,0 +1,180 @@
+{
+  "day": 14,
+  "season": "Early Spring",
+  "town": "Lantern Hollow",
+  "paper": {
+    "stories": [
+      {
+        "headline": "The First Lantern Night",
+        "body": "To mark two weeks since the town began, the critters held Lantern Hollow's first Lantern Night. Everyone made a lantern from whatever the river had given them: bottle glass, the tin kettle, the boot, even the sock. Marty's cracked jar couldn't glow, so he hung it up empty \"for symbolism.\" Despite the drizzle, the whole canopy was lit up by dark.",
+        "image": "img/paper/day-014-lanterns.svg",
+        "image_alt": "Lanterns of every color glowing through the canopy at night"
+      },
+      {
+        "headline": "Darwin Speaks",
+        "body": "In the middle of Lantern Night, Darwin walked in from the east, climbed onto the mill step, and spoke for the first time in a week. \"It's done,\" he said, and pinned his map to the mill board. It shows every trail, stream and hollow for a day's walk in every direction. \"There's nothing left out there to find,\" he told the crowd. Then he walked home and took the boards off his den.",
+        "image": "img/paper/day-014-map.svg",
+        "image_alt": "Darwin's full map pinned to the mill board between two lanterns"
+      },
+      {
+        "headline": "Bram Makes It Right With Johan",
+        "body": "Before the lanterns were lit, Captain Bram stood up and apologized to Johan for the canoe vote. He promised Johan first pick of the next big wood the river brings. Johan looked at him for a long moment and said, \"Fine.\" From Johan, that's practically a hug.",
+        "image": "img/paper/day-014-apology.svg",
+        "image_alt": "Captain Bram and Johan facing each other under a lantern"
+      },
+      {
+        "headline": "Cure-All Rationed",
+        "body": "So many critters lined up for Carolyn's elixir that she announced one drop per critter per week. She needs \"more of the main ingredient,\" she said, and wouldn't say what that is. A few critters at Lantern Night noticed her paws shaking as she hung her lantern.",
+        "image": "img/paper/day-014-drop.svg",
+        "image_alt": "A small green bottle with a single drop"
+      },
+      {
+        "headline": "River Delivers: A Brass Button",
+        "body": "It now hangs on a string from the mill board, just above Darwin's map.",
+        "image": "img/paper/day-014-button.svg",
+        "image_alt": "A brass button hanging on a string above the map on the mill board"
+      },
+      {
+        "headline": "Weather",
+        "body": "Grey with a light drizzle.",
+        "image": "img/paper/day-014-drizzle.svg",
+        "image_alt": "Grey clouds and light drizzle"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "darwin",
+      "time": "10:40 PM",
+      "text": "Done.",
+      "votes": 302,
+      "reactions": {
+        "🦊": 110,
+        "🗺️": 80,
+        "😮": 41
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "HE POSTED"
+        },
+        {
+          "author": "hazel",
+          "text": "The map is beautiful, Darwin. Thank you."
+        },
+        {
+          "author": "darwin",
+          "text": "Don't wave."
+        }
+      ]
+    },
+    {
+      "author": "hazel",
+      "time": "9:50 PM",
+      "text": "Lantern Night from our branch. The kits made theirs from the marble and a thimble. I have never been prouder of a thimble.",
+      "votes": 176,
+      "reactions": {
+        "🏮": 70,
+        "🥹": 48
+      },
+      "comments": [
+        {
+          "author": "boot_frogs",
+          "text": "we made ours out of the boot. we are sleeping next door tonight"
+        },
+        {
+          "author": "squirrel",
+          "text": "the sock one is my favorite. it glows stripey"
+        }
+      ],
+      "image": "img/paper/day-014-lanterns.svg",
+      "image_alt": "Lanterns glowing through the canopy at night"
+    },
+    {
+      "author": "marty",
+      "time": "9:05 PM",
+      "text": "My jar is hung. It does not glow. It is there for symbolism. You may each decide what it symbolizes.",
+      "votes": 109,
+      "reactions": {
+        "🫙": 40,
+        "🏮": 22
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "Symbolizes Tufty."
+        },
+        {
+          "author": "bram",
+          "text": "It symbolizes the night the Hollow was lit, Marty. Leave it up."
+        }
+      ]
+    },
+    {
+      "author": "carolyn",
+      "time": "8:15 PM",
+      "text": "One drop per critter per week until further notice. I need more of the main ingredient. No, I will not say what it is. Yes, I am fine. Line up.",
+      "votes": 88,
+      "reactions": {
+        "🫙": 24,
+        "😟": 31
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "your paws ok?"
+        },
+        {
+          "author": "carolyn",
+          "text": "My paws are cold. It's drizzling. Next."
+        }
+      ]
+    },
+    {
+      "author": "bram",
+      "time": "6:50 PM",
+      "text": "Before we light the Hollow: I was wrong about the canoe vote, and I said so to Johan's face. First pick of the next big wood is his. A kingdom keeps its builders.",
+      "votes": 240,
+      "reactions": {
+        "👑": 66,
+        "🤝": 88
+      },
+      "comments": [
+        {
+          "author": "johan",
+          "text": "Fine."
+        },
+        {
+          "author": "mickey",
+          "text": "It's logged."
+        },
+        {
+          "author": "frog",
+          "text": "from Johan that's a hug"
+        }
+      ],
+      "image": "img/paper/day-014-apology.svg",
+      "image_alt": "Captain Bram and Johan under a lantern"
+    },
+    {
+      "author": "rabbit",
+      "time": "5:30 PM",
+      "text": "lanterns tonight!!! bring whatever the river gave you. yes the sock counts. yes the boot counts. the boot frogs are bringing the boot and also living in it",
+      "votes": 134,
+      "reactions": {
+        "🏮": 58,
+        "🧦": 20
+      },
+      "comments": [
+        {
+          "author": "young_rabbit",
+          "text": "i'm bringing mine to the river"
+        },
+        {
+          "author": "gus",
+          "text": "Light is only borrowed. Borrow it well."
+        }
+      ]
+    }
+  ]
+}

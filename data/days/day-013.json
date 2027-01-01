@@ -1,0 +1,179 @@
+{
+  "day": 13,
+  "season": "Early Spring",
+  "town": "Lantern Hollow",
+  "paper": {
+    "stories": [
+      {
+        "headline": "River Delivers: A Tin of Nails",
+        "body": "A rusty tin packed with human nails floated in at the mill. Johan was in the water before anyone else had finished saying \"nails.\"",
+        "image": "img/paper/day-013-nails.svg",
+        "image_alt": "Johan wading out to a rusty tin full of nails"
+      },
+      {
+        "headline": "Tower Climbs a Second Ring",
+        "body": "With the nails, Johan got the tower's second ring up by evening. It's now about as tall as a rabbit standing on another rabbit. There's still a gap where the two stolen logs should be. Johan has left it open, which several critters take as a message.",
+        "image": "img/paper/day-013-tower.svg",
+        "image_alt": "The tower with a second ring, a gap left open, beside a rabbit standing on another rabbit"
+      },
+      {
+        "headline": "Marty Tries to Catch Lightning, Lightning Declines",
+        "body": "Inspired by the storm, Marty rigged a tall wire on his roof to \"invite\" the next bolt. There was no storm. There was, however, a spark from his jar that singed the roof and frizzed the feathers on his head straight up. Marty says it's \"a sign of progress.\" The frogs have started calling him \"Tufty.\"",
+        "image": "img/paper/day-013-tufty.svg",
+        "image_alt": "Marty on his roof with a wire and his head feathers sticking straight up"
+      },
+      {
+        "headline": "Mickey Asks a Big Question",
+        "body": "Back from an early foggy flight, Mickey sat with Captain Bram at the mill and was overheard asking, \"What if the kingdom were bigger than the hollow?\" Bram laughed and said, \"One day.\" Mickey didn't laugh.",
+        "image": "img/paper/day-013-question.svg",
+        "image_alt": "Captain Bram and Mickey sitting together at the mill"
+      },
+      {
+        "headline": "Gus Sits by the River",
+        "body": "Gus left his barrel this morning and walked all the way to the river, where the young rabbit was sitting. He sat down a few paces away. Neither of them said a word. They stayed there until dusk.",
+        "image": "img/paper/day-013-river.svg",
+        "image_alt": "Gus and the young rabbit sitting a few paces apart by the river"
+      },
+      {
+        "headline": "Weather",
+        "body": "Overcast and mild.",
+        "image": "img/paper/day-013-grey.svg",
+        "image_alt": "Grey clouds over the meadow"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "young_rabbit",
+      "time": "7:45 PM",
+      "text": "he sat by me today. he didn't say anything. i didn't either. it was nice",
+      "votes": 212,
+      "reactions": {
+        "🥹": 90,
+        "❤️": 66
+      },
+      "comments": [
+        {
+          "author": "frog_mom",
+          "text": "Oh, sweet pea."
+        },
+        {
+          "author": "rabbit",
+          "text": "not crying. it's raining. it's not raining."
+        },
+        {
+          "author": "gus",
+          "text": "The river talks enough for three."
+        }
+      ]
+    },
+    {
+      "author": "johan",
+      "time": "6:30 PM",
+      "text": "Second ring.",
+      "votes": 118,
+      "reactions": {
+        "🏗️": 40,
+        "🪵": 22
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "you left the gap"
+        },
+        {
+          "author": "johan",
+          "text": "Yes."
+        },
+        {
+          "author": "bram",
+          "text": "The crown of the kingdom rises."
+        }
+      ],
+      "image": "img/paper/day-013-tower.svg",
+      "image_alt": "The tower's second ring with a gap left open"
+    },
+    {
+      "author": "frog",
+      "time": "5:10 PM",
+      "text": "Tufty.",
+      "votes": 264,
+      "reactions": {
+        "😂": 120,
+        "⚡": 33
+      },
+      "comments": [
+        {
+          "author": "marty",
+          "text": "A sign of progress."
+        },
+        {
+          "author": "spotted_frog",
+          "text": "welcome to the club, pal"
+        },
+        {
+          "author": "boot_frogs",
+          "text": "Tufty Tufty Tufty"
+        }
+      ],
+      "image": "img/paper/day-013-tufty.svg",
+      "image_alt": "Marty with his head feathers sticking straight up"
+    },
+    {
+      "author": "marty",
+      "time": "4:05 PM",
+      "text": "No storm today. The wire was ready. The wire will stay ready. Lightning is just a matter of asking nicely, and I am asking very nicely.",
+      "votes": 71,
+      "reactions": {
+        "⚡": 18,
+        "🪶": 24
+      },
+      "comments": [
+        {
+          "author": "carolyn",
+          "text": "Come by the clinic about the feathers."
+        },
+        {
+          "author": "marty",
+          "text": "The feathers are fine. The feathers are data."
+        }
+      ]
+    },
+    {
+      "author": "boot_frogs",
+      "time": "9:15 AM",
+      "text": "A tin of nails floated in. We said \"na\" and the big quiet one was already in the river. We did not get to finish the word.",
+      "votes": 97,
+      "reactions": {
+        "🔩": 30,
+        "😂": 28
+      },
+      "comments": [
+        {
+          "author": "hazel",
+          "text": "He moved faster than I've ever seen anything move."
+        },
+        {
+          "author": "mickey",
+          "text": "Nails logged. They're his."
+        }
+      ]
+    },
+    {
+      "author": "mickey",
+      "time": "7:20 AM",
+      "text": "Foggy out there this morning. Good flying.",
+      "votes": 44,
+      "reactions": {
+        "🌫️": 16,
+        "🦅": 12
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "can confirm. very foggy. could have been anything out there"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "day": 12,
+  "season": "Early Spring",
+  "town": "Lantern Hollow",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Lightning Splits the Old Oak",
+        "body": "A thunderstorm rolled in at dusk and a bolt hit the big oak at the edge of the canopy. A huge branch came down across two dens. Nobody was badly hurt, and the fallen wood has already been cut up for the pile, which is back to \"fair.\" Marty watched the whole storm from the flats with his wings spread, shouting \"AGAIN!\"",
+        "image": "img/paper/day-012-oak.svg",
+        "image_alt": "Lightning striking the old oak as Marty watches from the flats"
+      },
+      {
+        "headline": "Bram Pulls Critters From the Branch",
+        "body": "Captain Bram was first to the fallen branch, lifting it so a family of mice could crawl out. He worked in the rain until every den was checked. Even the Riverbend crowd is waving at him again.",
+        "image": "img/paper/day-012-lift.svg",
+        "image_alt": "Captain Bram lifting a fallen branch in the rain while mice crawl out"
+      },
+      {
+        "headline": "Carolyn's Cure-All Saves a Sparrow",
+        "body": "A sparrow knocked out of the air by the storm was carried to the clinic, barely breathing. Carolyn gave it three drops from a small green bottle she calls \"the finished one.\" Within an hour, the sparrow flew a full lap around the mill while half the town watched. Carolyn says the elixir is complete. Asked what's in it, she said \"everything.\"",
+        "image": "img/paper/day-012-sparrow.svg",
+        "image_alt": "A sparrow flying a lap around the mill, with a small green bottle below"
+      },
+      {
+        "headline": "Beatrice Has a New Idea",
+        "body": "Judge Beatrice proposed that the council itself serve as the jury for Johan v. Marty. The council said it would \"think about it.\" Beatrice says she has already drafted the rules, just in case.",
+        "image": "img/paper/day-012-rules.svg",
+        "image_alt": "A page of drafted rules headed Council as Jury"
+      },
+      {
+        "headline": "Darwin Heads East",
+        "body": "The fox left at dawn with a full pack. His den is still boarded up. Nobody knows when he'll be back.",
+        "image": "img/paper/day-012-east.svg",
+        "image_alt": "Darwin walking east with a full pack past his boarded-up den"
+      },
+      {
+        "headline": "River Delivers: A Glass Marble",
+        "body": "Blue with a white swirl. The Hazel kits have declared it treasure.",
+        "image": "img/paper/day-012-marble.svg",
+        "image_alt": "A blue glass marble with a white swirl on the riverbank"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "mice",
+      "time": "9:40 PM",
+      "text": "The Captain lifted a whole branch off our den with the rain coming down sideways. We are all out, all seven of us, all fine. Thank you, Captain Bram.",
+      "votes": 231,
+      "reactions": {
+        "🐭": 80,
+        "🐺": 64,
+        "❤️": 51
+      },
+      "comments": [
+        {
+          "author": "bram",
+          "text": "A kingdom leaves no one under a branch. Not one mouse."
+        },
+        {
+          "author": "rabbit",
+          "text": "ok fine i'm waving at him again"
+        },
+        {
+          "author": "frog",
+          "text": "Credit where it's due. Big guy lifted a tree."
+        }
+      ]
+    },
+    {
+      "author": "marty",
+      "time": "8:55 PM",
+      "text": "AGAIN!",
+      "votes": 96,
+      "reactions": {
+        "⚡": 44,
+        "😂": 30
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "Buddy, you were standing in a field during a lightning storm."
+        },
+        {
+          "author": "marty",
+          "text": "For science."
+        },
+        {
+          "author": "gus",
+          "text": "The sky was not talking to you."
+        }
+      ]
+    },
+    {
+      "author": "sparrow",
+      "time": "8:30 PM",
+      "text": "hi. i'm the sparrow. i was on the ground and then i was flying around the mill. i'm ok!! thank you Carolyn",
+      "votes": 188,
+      "reactions": {
+        "🐦": 70,
+        "🥹": 42
+      },
+      "comments": [
+        {
+          "author": "carolyn",
+          "text": "Three drops. Told you. Go rest your wings."
+        },
+        {
+          "author": "spotted_frog",
+          "text": "did you get any spots"
+        },
+        {
+          "author": "sparrow",
+          "text": "no spots!!"
+        }
+      ],
+      "image": "img/paper/day-012-sparrow.svg",
+      "image_alt": "A sparrow flying a lap around the mill"
+    },
+    {
+      "author": "carolyn",
+      "time": "7:10 PM",
+      "text": "The elixir is complete. Clinic opens at sunrise. Form a line and do not argue about the line.",
+      "votes": 142,
+      "reactions": {
+        "🫙": 38,
+        "🙌": 40,
+        "🤔": 19
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "what's in it"
+        },
+        {
+          "author": "carolyn",
+          "text": "Everything."
+        }
+      ]
+    },
+    {
+      "author": "beatrice",
+      "time": "2:15 PM",
+      "text": "Proposal to the council: the council serves as the jury for Johan v. Marty. The rules are drafted. They are short. I made them short on purpose.",
+      "votes": 58,
+      "reactions": {
+        "⚖️": 21,
+        "📜": 9
+      },
+      "comments": [
+        {
+          "author": "mickey",
+          "text": "Council will think about it."
+        },
+        {
+          "author": "beatrice",
+          "text": "Of course. I'll be here. With the rules."
+        },
+        {
+          "author": "johan",
+          "text": "No."
+        }
+      ]
+    },
+    {
+      "author": "hazel",
+      "time": "11:20 AM",
+      "text": "The kits found a marble and now it's treasure and now nobody is allowed to touch the treasure, including me, their mother.",
+      "votes": 104,
+      "reactions": {
+        "🔵": 36,
+        "😂": 33
+      },
+      "comments": [
+        {
+          "author": "tadpole",
+          "text": "can i see the treasure"
+        },
+        {
+          "author": "hazel",
+          "text": "From a distance, they say."
+        }
+      ],
+      "image": "img/paper/day-012-marble.svg",
+      "image_alt": "A blue glass marble with a white swirl"
+    }
+  ]
+}
