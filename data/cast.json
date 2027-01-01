@@ -174,5 +174,13 @@
     "role": "Townsfolk",
     "avatar": "avatars/townsfolk.svg",
     "named": false
+  },
+  "boot_frogs": {
+    "name": "the boot frogs",
+    "handle": "boot_house_frogs",
+    "species": "frogs",
+    "role": "Townsfolk",
+    "avatar": "avatars/townsfolk.svg",
+    "named": false
   }
 }

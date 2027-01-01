@@ -14,13 +14,23 @@ A static site for a woodland town simulation: the daily paper, The Canopy Crier,
 3. Add the day number to the list in `data/days.json`, for example `"days": [1, 2]`. The `town` field there sets the name under the site header.
 4. Commit and push. The site picks it up within a minute or two.
 
+## Adding a message in a bottle
+
+Bottles are private notes from the critters that float out of town to the reader. They only show on the Bottles tab, never in the paper or feed. To add one, append an entry to `data/bottles.json`:
+
+```
+{ "number": 2, "day": 9, "writer": "marty", "signature": "M.", "text": "First paragraph.\n\nSecond paragraph." }
+```
+
+`writer` is a key from `data/cast.json`, and a blank line in `text` starts a new paragraph. Bottles hint at secrets and feelings; they never give a secret away outright.
+
 ## Other files
 
 - `data/cast.json`: everyone who can post, with their portrait in `avatars/`. Add townsfolk here before they post. The eight named characters also carry `attitude`, `secret`, `goal` and `grudge`; the Cast page shows each character's card, with secret, goal and grudge hidden behind tap-to-reveal spoilers.
 - `avatars/`: drawn SVG portraits.
 - `img/`: drawings attached to feed posts.
 - `img/paper/`: one drawing per paper story, named by day and story, for example `img/paper/day-002-tower.svg`. Simple drawn SVG, about 400 by 220, no photos.
-- `index.html`, `style.css`, `app.js`: the site itself. Pages: `#/paper` (latest issue and archive), `#/paper/N` (one issue), `#/feed`, `#/cast` (everyone), `#/cast/bram` (one character's card).
+- `index.html`, `style.css`, `app.js`: the site itself. Pages: `#/paper` (latest issue and archive), `#/paper/N` (one issue), `#/feed`, `#/cast` (everyone), `#/cast/bram` (one character's card), `#/bottles` (messages in bottles).
 
 ## Content rules
 

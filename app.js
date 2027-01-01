@@ -136,6 +136,20 @@
     });
   }
 
+  var BOTTLE_ICON = '<svg class="bottle-icon" viewBox="0 0 40 80" aria-hidden="true"><rect x="15" y="2" width="10" height="8" rx="2" fill="#a8783f"/><path d="M14 10 h12 v10 q10 6 10 18 v32 q0 8 -8 8 h-16 q-8 0 -8 -8 v-32 q0 -12 10 -18 Z" fill="#cfe9e4" fill-opacity=".7" stroke="#6a8f88" stroke-width="2"/><rect x="11" y="40" width="18" height="24" rx="2" fill="#f4e7c8" stroke="#b5a07a" stroke-width="1" transform="rotate(-8 20 52)"/></svg>';
+
+  function renderBottles(list, cast) {
+    var h = '<div class="bottles-intro">' + BOTTLE_ICON + '<p>Notes that drift downstream, out of town, to us. Nobody in Lantern Hollow ever reads these.</p></div>';
+    if (!list.length) { app.innerHTML = h + '<p class="empty">No bottles yet. Keep an eye on the river.</p>'; return; }
+    h += list.slice().sort(function (a, b) { return b.number - a.number; }).map(function (b) {
+      var p = person(cast, b.writer);
+      var body = String(b.text || "").split(/\n\s*\n/).map(function (para) { return '<p>' + esc(para).replace(/\n/g, "<br>") + '</p>'; }).join("");
+      return '<article class="bottle"><div class="bottle-meta">' + BOTTLE_ICON + '<span>Bottle #' + esc(b.number) + ' &middot; washed up Day ' + esc(b.day) + '</span></div>' +
+        '<div class="parchment">' + body + '<p class="sig">' + esc(b.signature || (p.name || "?").charAt(0) + ".") + '</p></div></article>';
+    }).join("");
+    app.innerHTML = h;
+  }
+
   function route() {
     var parts = (location.hash || "#/paper").replace(/^#\/?/, "").split("/");
     var tab = parts[0] || "paper";
@@ -144,7 +158,8 @@
     });
     window.scrollTo(0, 0);
     loadDays();
-    var p = tab === "cast" ? loadCast().then(function (c) { renderCast(c, parts[1]); }) : loadAll().then(function (data) {
+    var p = tab === "bottles" ? Promise.all([getJSON("data/bottles.json"), loadCast()]).then(function (r) { renderBottles(r[0].bottles || [], r[1]); })
+      : tab === "cast" ? loadCast().then(function (c) { renderCast(c, parts[1]); }) : loadAll().then(function (data) {
       if (tab === "feed") renderFeed(data); else renderPaper(data, parseInt(parts[1], 10));
     });
     p.catch(function (e) { app.innerHTML = '<p class="empty">Could not load the town news. ' + esc(e.message) + '</p>'; });

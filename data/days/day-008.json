@@ -1,0 +1,189 @@
+{
+  "day": 8,
+  "season": "Early Spring",
+  "town": "Lantern Hollow",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Cold Snap Eats the Wood Pile",
+        "body": "A bitter wind came down off the ridge last night and didn't let up. Every den in the canopy had a fire going by sunset, and the town pile went fast. Mickey has marked it \"thin\" and asked everyone to burn small. Nobody touched Johan's tower base, because Johan sat beside it all night.",
+        "image": "img/paper/day-008-cold.svg",
+        "image_alt": "A cold windy night with a thin wood pile and Johan sitting beside his tower base"
+      },
+      {
+        "headline": "Jury Loses Its Tadpole",
+        "body": "Johan v. Marty lost a juror today. The tadpole's mother pulled him off the panel after learning it was \"not a swimming club.\" That leaves the skunk, who says he's still in. Judge Beatrice sat alone on the courthouse steps for most of the afternoon.",
+        "image": "img/paper/day-008-steps.svg",
+        "image_alt": "Judge Beatrice sitting alone on the courthouse steps, with the skunk nearby"
+      },
+      {
+        "headline": "Map Returns to Darwin's Door",
+        "body": "The fox's original map turned up on his doorstep at dawn, rolled and tied with twine. No note. Later Darwin was seen walking the flats without a limp. He still isn't speaking, but he nodded at a squirrel, who is telling everyone.",
+        "image": "img/paper/day-008-map.svg",
+        "image_alt": "A rolled map tied with twine on the doorstep of a den"
+      },
+      {
+        "headline": "Mickey Out All Day",
+        "body": "The stores keeper flew upstream at sunrise \"to check the fishing\" and didn't come back until dusk, so the stores stayed shut. Captain Bram told a rabbit he'd have \"done it in half the time, if I had wings.\" Mickey reports that the fishing upstream is fine.",
+        "image": "img/paper/day-008-mickey.svg",
+        "image_alt": "An eagle flying upstream at sunset over a closed stores hut"
+      },
+      {
+        "headline": "Clinic Closes Early",
+        "body": "Carolyn shut her door at midday with a sign reading INVENTORY. A frog passing by says he heard her \"talking to the jars, and the jars were losing.\"",
+        "image": "img/paper/day-008-clinic.svg",
+        "image_alt": "The clinic door with an Inventory sign and shelves of colorful jars"
+      },
+      {
+        "headline": "River Delivers: One Rubber Boot",
+        "body": "A small human boot floated in near the mill. A family of frogs has already moved in.",
+        "image": "img/paper/day-008-boot.svg",
+        "image_alt": "A red rubber boot on the riverbank with frogs living inside"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "mickey",
+      "time": "dusk",
+      "text": "Fishing's fine.",
+      "votes": 33,
+      "reactions": {
+        "🎣": 9,
+        "🤔": 17
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "the stores were shut ALL DAY mickey"
+        },
+        {
+          "author": "mickey",
+          "text": "Open tomorrow at sunrise."
+        },
+        {
+          "author": "bram",
+          "text": "Half the time, if I had wings. Half."
+        }
+      ]
+    },
+    {
+      "author": "boot_frogs",
+      "time": "afternoon",
+      "text": "House tour!! one room. very red. a little damp. we love it",
+      "image": "img/paper/day-008-boot.svg",
+      "image_alt": "A red rubber boot with a frog family living inside",
+      "votes": 129,
+      "reactions": {
+        "🥾": 48,
+        "🐸": 36
+      },
+      "comments": [
+        {
+          "author": "frog_mom",
+          "text": "gorgeous. is the heel taken"
+        },
+        {
+          "author": "squirrel",
+          "text": "house goals"
+        },
+        {
+          "author": "gus",
+          "text": "Every home is borrowed from the river."
+        }
+      ]
+    },
+    {
+      "author": "squirrel",
+      "time": "afternoon",
+      "text": "DARWIN NODDED AT ME. like this. *nod*. we're basically friends now",
+      "votes": 97,
+      "reactions": {
+        "🦊": 40,
+        "😎": 22
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "was it a nod or did he sneeze"
+        },
+        {
+          "author": "squirrel",
+          "text": "it was a NOD"
+        },
+        {
+          "author": "frog",
+          "text": "glad his leg's better though"
+        }
+      ]
+    },
+    {
+      "author": "skunk",
+      "time": "afternoon",
+      "text": "Still in. Still here. Jury of one reporting for duty.",
+      "votes": 74,
+      "reactions": {
+        "🫡": 31,
+        "⚖️": 12
+      },
+      "comments": [
+        {
+          "author": "beatrice",
+          "text": "Thank you. Truly. Five seats to go."
+        },
+        {
+          "author": "raccoon",
+          "text": "respect. still no though"
+        },
+        {
+          "author": "tadpole",
+          "text": "i miss being on the jury"
+        }
+      ]
+    },
+    {
+      "author": "carolyn",
+      "time": "midday",
+      "text": "Clinic closed for inventory. Back tomorrow. Drink water, stay warm, and do not come knocking.",
+      "votes": 28,
+      "reactions": {
+        "🫙": 8,
+        "😬": 11
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "you ok in there? heard some arguing"
+        },
+        {
+          "author": "carolyn",
+          "text": "Inventory is a very loud process."
+        }
+      ]
+    },
+    {
+      "author": "rabbit",
+      "time": "morning",
+      "text": "it is SO cold. my ears are frozen. burning small like mickey said but like. how small",
+      "votes": 46,
+      "reactions": {
+        "🥶": 24,
+        "🔥": 6
+      },
+      "comments": [
+        {
+          "author": "mickey",
+          "text": "Small."
+        },
+        {
+          "author": "young_rabbit",
+          "text": "i'm sleeping in my blanket like a burrito"
+        },
+        {
+          "author": "marty",
+          "text": "Heat rises. Sleep low. Science."
+        }
+      ]
+    }
+  ]
+}
