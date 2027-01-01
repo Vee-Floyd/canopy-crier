@@ -20,8 +20,13 @@
   }
   function loadDays() {
     return cache.days ? Promise.resolve(cache.days) : getJSON("data/days.json").then(function (d) {
+      setTown(d.town);
       return (cache.days = d.days.slice().sort(function (a, b) { return b - a; }));
     });
+  }
+  function setTown(t) {
+    var el = document.getElementById("town");
+    if (el) { el.textContent = t || ""; el.hidden = !t; }
   }
   function loadIssue(n) {
     if (cache.issues[n]) return Promise.resolve(cache.issues[n]);
@@ -46,7 +51,7 @@
     var idx = days.indexOf(n);
     var newer = idx > 0 ? days[idx - 1] : null, older = idx < days.length - 1 ? days[idx + 1] : null;
     var h = '<article class="newspaper"><div class="masthead"><h1>The Canopy Crier</h1>' +
-      '<div class="tag">All the news that floats down the river</div></div>' +
+      '<div class="tag">' + (issue.town ? 'The Canopy Crier of ' + esc(issue.town) : 'All the news that floats down the river') + '</div></div>' +
       '<div class="dateline"><span>Day ' + esc(issue.day) + '</span><span>' + esc(issue.season) + '</span><span>One acorn</span></div>';
     if (lead) h += '<section class="lead">' + storyImg(lead) + '<h2>' + esc(lead.headline) + '</h2><p>' + esc(lead.body) + '</p></section>';
     h += '<div class="cols">' + rest.map(function (st) {
@@ -115,6 +120,7 @@
       a.classList.toggle("on", a.getAttribute("data-tab") === tab);
     });
     window.scrollTo(0, 0);
+    loadDays();
     var p = tab === "cast" ? loadCast().then(renderCast) : loadAll().then(function (data) {
       if (tab === "feed") renderFeed(data); else renderPaper(data, parseInt(parts[1], 10));
     });

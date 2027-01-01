@@ -1,0 +1,204 @@
+{
+  "day": 7,
+  "season": "Early Spring",
+  "town": "Lantern Hollow",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Welcome to Lantern Hollow",
+        "body": "It's official. After a morning of voting at the mill, the town has a name: Lantern Hollow. It won comfortably, though not by the landslide the chalk suggested. Riverbend came second, Bramwood third, and \"Nowhere\" got four votes, all of them in the same handwriting. A few Bramwood backers asked for a recount. There wasn't one.",
+        "image": "img/paper/day-007-welcome.svg",
+        "image_alt": "A wooden sign reading Welcome to Lantern Hollow with confetti and a small glowing jar"
+      },
+      {
+        "headline": "Bram Takes It Well",
+        "body": "Captain Bram surprised everyone. Instead of overruling the vote, he climbed onto the mill step and said a kingdom \"is named by its people, and lit by its people too.\" Then he raised a cup to Marty's jar. The crowd cheered him louder than it has all week. Marty looked like he might cry. Johan clapped, slowly.",
+        "image": "img/paper/day-007-toast.svg",
+        "image_alt": "Captain Bram on the mill step raising a cup while the crowd cheers"
+      },
+      {
+        "headline": "Tower Foundation Laid",
+        "body": "Johan set the first ring of the tower's base today with the six logs from stores. It's knee high, but it's a start.",
+        "image": "img/paper/day-007-base.svg",
+        "image_alt": "A knee-high ring of logs with a dotted line showing how tall the tower might someday be"
+      },
+      {
+        "headline": "A Copy of Darwin's Map Appears",
+        "body": "A rough copy of Darwin's map, drawn in charcoal, was found pinned to the mill board this morning under the words \"FOR EVERYONE.\" Whoever stole the original copied it first. Darwin tore it down, and then found two more copies around town by noon. He has stopped speaking to anyone.",
+        "image": "img/paper/day-007-copies.svg",
+        "image_alt": "A charcoal copy of a map pinned to the mill board under the words For Everyone, with two more copies nearby"
+      },
+      {
+        "headline": "River Delivers: A Tin Spoon",
+        "body": "One bent spoon. The Hazel kits are using it as a slide.",
+        "image": "img/paper/day-007-spoon.svg",
+        "image_alt": "Two squirrel kits sliding down a bent tin spoon"
+      },
+      {
+        "headline": "Weather",
+        "body": "Mild and breezy.",
+        "image": "img/paper/day-007-weather.svg",
+        "image_alt": "A mild breezy day with a sun and light wind"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "hazel",
+      "time": "evening",
+      "text": "the kits found the best slide in Lantern Hollow",
+      "image": "img/paper/day-007-spoon.svg",
+      "image_alt": "Squirrel kits sliding down a bent spoon",
+      "votes": 88,
+      "reactions": {
+        "🥄": 31,
+        "🥹": 24
+      },
+      "comments": [
+        {
+          "author": "tadpole",
+          "text": "can i have a turn"
+        },
+        {
+          "author": "hazel",
+          "text": "one slide per kit. then you"
+        },
+        {
+          "author": "young_rabbit",
+          "text": "me next"
+        }
+      ]
+    },
+    {
+      "author": "bram",
+      "time": "afternoon",
+      "text": "A kingdom is named by its people, and lit by its people too. To Lantern Hollow. And to Marty's jar.",
+      "votes": 176,
+      "reactions": {
+        "🏮": 70,
+        "🐺": 38,
+        "🥂": 29
+      },
+      "comments": [
+        {
+          "author": "marty",
+          "text": "Thank you, Captain. Truly."
+        },
+        {
+          "author": "johan",
+          "text": "Slow clap."
+        },
+        {
+          "author": "carolyn",
+          "text": "Well said, Bram."
+        },
+        {
+          "author": "rabbit",
+          "text": "okay i'm waving again"
+        }
+      ]
+    },
+    {
+      "author": "johan",
+      "time": "afternoon",
+      "text": "Base is down. Knee high.",
+      "image": "img/paper/day-007-base.svg",
+      "image_alt": "A knee-high ring of logs for the tower's base",
+      "votes": 54,
+      "reactions": {
+        "🏗️": 19,
+        "🪵": 11
+      },
+      "comments": [
+        {
+          "author": "mickey",
+          "text": "Six logs, all accounted for."
+        },
+        {
+          "author": "squirrel",
+          "text": "can we sit on it"
+        },
+        {
+          "author": "johan",
+          "text": "No."
+        }
+      ]
+    },
+    {
+      "author": "raccoon",
+      "time": "noon",
+      "text": "Bramwood deserved a recount. That's all I'll say.",
+      "votes": 12,
+      "reactions": {
+        "🙄": 21,
+        "🦝": 4
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "there was no recount"
+        },
+        {
+          "author": "raccoon",
+          "text": "That's all I'll say. Again."
+        },
+        {
+          "author": "gus",
+          "text": "Four votes for Nowhere. A movement has begun."
+        }
+      ]
+    },
+    {
+      "author": "frog",
+      "time": "noon",
+      "text": "Found ANOTHER copy of the fox's map stuck up by the reeds. \"FOR EVERYONE,\" it says. Third one today.",
+      "votes": 67,
+      "reactions": {
+        "😬": 26,
+        "🗺️": 14
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "this isn't right. it's his map"
+        },
+        {
+          "author": "squirrel",
+          "text": "i mean... now we know where the berry patches are"
+        },
+        {
+          "author": "carolyn",
+          "text": "Whoever is doing this, stop. He's still healing."
+        },
+        {
+          "author": "frog_mom",
+          "text": "teaching my kids not to take other critters' things. this is a good example"
+        }
+      ]
+    },
+    {
+      "author": "frog",
+      "time": "morning",
+      "text": "WE ARE LANTERN HOLLOW!!!",
+      "votes": 241,
+      "reactions": {
+        "🏮": 102,
+        "🎉": 77
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "LANTERN HOLLOW LET'S GOOO"
+        },
+        {
+          "author": "rabbit",
+          "text": "riverbend forever in our hearts"
+        },
+        {
+          "author": "tadpole",
+          "text": "i voted!! i think"
+        }
+      ]
+    }
+  ]
+}

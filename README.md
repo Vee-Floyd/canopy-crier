@@ -8,9 +8,10 @@ A static site for a woodland town simulation: the daily paper, The Canopy Crier,
 2. Edit it:
    - `day`: the day number.
    - `season`: for example "Early Spring".
+   - `town`: the town's name ("Lantern Hollow" from Day 7 on). The paper's tagline shows it.
    - `paper.stories`: the paper's stories in order. The first one is the front-page lead. Each story can have an `image` (a drawing) and `image_alt` (a short description of it).
    - `feed`: the day's posts, newest first. Each post has `author` (a key from `data/cast.json`), `time`, `text`, `votes`, `reactions`, and `comments`. A comment can have `replies`. A post can add an `image` (a drawing in `img/`) and `image_alt`.
-3. Add the day number to the list in `data/days.json`, for example `"days": [1, 2]`.
+3. Add the day number to the list in `data/days.json`, for example `"days": [1, 2]`. The `town` field there sets the name under the site header.
 4. Commit and push. The site picks it up within a minute or two.
 
 ## Other files
