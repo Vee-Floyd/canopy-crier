@@ -1,0 +1,180 @@
+{
+  "day": 11,
+  "season": "Early Spring",
+  "town": "Lantern Hollow",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Council Splits the Canoe Difference",
+        "body": "After two hours of arguing at the mill, the council landed on a compromise nobody loves. The canoe stays whole. It will be a fishing boat most days and the royal barge \"on occasions of state,\" as Captain Bram put it. Johan, who wanted it for tower wood, got nothing. He left before the vote was read.",
+        "image": "img/paper/day-011-council.svg",
+        "image_alt": "The canoe with a fishing pole on one side and a crown on the other"
+      },
+      {
+        "headline": "River Delivers: A Human Fishing Net",
+        "body": "A big tangle of old netting came down this morning, as if the river had been listening. Mickey claimed it for the new fishing boat before anyone else could speak.",
+        "image": "img/paper/day-011-net.svg",
+        "image_alt": "A tangle of fishing net on the riverbank with Mickey landing beside it"
+      },
+      {
+        "headline": "Mickey's First Haul",
+        "body": "By afternoon, Mickey had the net on the canoe, six frogs paddling, and the biggest catch of the spring in the pantry. The rabbits who grumbled at him about the wood pile brought him a thank-you flower. The squirrel who says she saw him downstream now admits the mornings have been \"very foggy lately\" and she \"may have seen a heron.\"",
+        "image": "img/paper/day-011-haul.svg",
+        "image_alt": "Six frogs paddling the canoe over a river full of fish, with Mickey overhead"
+      },
+      {
+        "headline": "A Fence on the Flats",
+        "body": "Johan and Marty spent the day building a fence between the workshop and the lumber yard. Each built his own half, from his own side, without speaking. The two halves don't quite meet in the middle.",
+        "image": "img/paper/day-011-fence.svg",
+        "image_alt": "Two halves of a fence that don't meet in the middle"
+      },
+      {
+        "headline": "Gus Looks Around",
+        "body": "The young rabbit who used to sit by Gus's barrel spent the morning alone by the river instead. Around noon, Gus climbed out of his barrel and looked up and down the path for a long while. Then he climbed back in.",
+        "image": "img/paper/day-011-gus.svg",
+        "image_alt": "Gus peering out of his barrel at the path, with a small rabbit far off by the river"
+      },
+      {
+        "headline": "Weather",
+        "body": "Thick mist at dawn, then clear and warm.",
+        "image": "img/paper/day-011-mist.svg",
+        "image_alt": "Morning mist over the meadow with the sun coming through"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "mickey",
+      "time": "5:40 PM",
+      "text": "Pantry's full.",
+      "votes": 188,
+      "reactions": {
+        "🐟": 64,
+        "🦅": 40
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "We paddled. Please note the paddling."
+        },
+        {
+          "author": "mickey",
+          "text": "Noted."
+        },
+        {
+          "author": "bram",
+          "text": "A fine day for the kingdom's fleet."
+        }
+      ]
+    },
+    {
+      "author": "boot_frogs",
+      "time": "4:15 PM",
+      "text": "Six of us paddled the big green boat all afternoon. Arms gone. Pantry full. Would paddle again. Not tomorrow.",
+      "image": "img/paper/day-011-haul.svg",
+      "image_alt": "Six frogs paddling the canoe over a river full of fish",
+      "votes": 152,
+      "reactions": {
+        "🛶": 51,
+        "💪": 38
+      },
+      "comments": [
+        {
+          "author": "tadpole",
+          "text": "next time can i paddle"
+        },
+        {
+          "author": "frog_mom",
+          "text": "When your arms grow in, sweet pea."
+        }
+      ]
+    },
+    {
+      "author": "rabbit",
+      "time": "3:30 PM",
+      "text": "We brought Mickey a thank-you flower. Yes we grumbled about the wood pile. Yes we are big enough to say thank you. Look at this flower.",
+      "votes": 121,
+      "reactions": {
+        "🌼": 47,
+        "🥹": 22
+      },
+      "comments": [
+        {
+          "author": "mickey",
+          "text": "Thank you. It's in a cup in the stores."
+        },
+        {
+          "author": "squirrel",
+          "text": "mickey has a flower now. growth."
+        }
+      ]
+    },
+    {
+      "author": "squirrel",
+      "time": "1:05 PM",
+      "text": "ok so the mornings have been VERY foggy lately. it might have been a heron. i am prepared to say it was possibly a heron.",
+      "votes": 96,
+      "reactions": {
+        "🌫️": 33,
+        "🐦": 19
+      },
+      "comments": [
+        {
+          "author": "raccoon",
+          "text": "told you there are other birds"
+        },
+        {
+          "author": "hazel",
+          "text": "Maybe stop watching the sky and help with the slide."
+        }
+      ]
+    },
+    {
+      "author": "marty",
+      "time": "12:20 PM",
+      "text": "Property lines are a social construct. Fences, however, are apparently a physical one.",
+      "image": "img/paper/day-011-fence.svg",
+      "image_alt": "Two halves of a fence that don't meet in the middle",
+      "votes": 77,
+      "reactions": {
+        "😂": 30,
+        "🪵": 12
+      },
+      "comments": [
+        {
+          "author": "frog",
+          "text": "Buddy, there's a gap you could walk a badger through."
+        },
+        {
+          "author": "johan",
+          "text": "Yours."
+        }
+      ]
+    },
+    {
+      "author": "bram",
+      "time": "10:45 AM",
+      "text": "The council has spoken, and wisely. The canoe will feed us most days and carry the crown on occasions of state. Both are, of course, the same thing: a kingdom that eats well and stands tall.",
+      "votes": 140,
+      "reactions": {
+        "👑": 42,
+        "🛶": 30,
+        "🙄": 15
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "what counts as an occasion of state"
+        },
+        {
+          "author": "bram",
+          "text": "You'll know. There will be a speech."
+        },
+        {
+          "author": "beatrice",
+          "text": "For the record, the vote was properly held and properly counted."
+        }
+      ]
+    }
+  ]
+}
