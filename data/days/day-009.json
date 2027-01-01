@@ -1,0 +1,167 @@
+{
+  "day": 9,
+  "season": "Early Spring",
+  "town": "Lantern Hollow",
+  "paper": {
+    "stories": [
+      {
+        "headline": "Cold Snap Breaks",
+        "body": "The wind dropped overnight and the sun came out warm. The town pile is still thin, but nobody needs a fire tonight.",
+        "image": "img/paper/day-009-sun.svg",
+        "image_alt": "A warm sun over a small wood pile and a rabbit"
+      },
+      {
+        "headline": "Two Logs Missing From the Tower",
+        "body": "Johan came down at dawn to find a gap in his tower base where two logs used to be. Someone burned them during the cold, he believes, on the one night he went home to sleep. Nobody has owned up. Johan walked the canopy looking at every chimney and said nothing the whole time, which several critters found worse than shouting.",
+        "image": "img/paper/day-009-gap.svg",
+        "image_alt": "Johan standing by his tower base with a gap where two logs are missing"
+      },
+      {
+        "headline": "Carolyn's Cough Cure Works",
+        "body": "A rabbit who has been coughing since winter took one dose of Carolyn's newest tonic and stopped by lunch. Carolyn's line ran past the mill by afternoon. \"I told you,\" she told everyone, several times.",
+        "image": "img/paper/day-009-cure.svg",
+        "image_alt": "A line of rabbits outside Carolyn's clinic and a tonic cup"
+      },
+      {
+        "headline": "Gus Finally Shouts",
+        "body": "The young rabbit who sits by Gus's barrel was there again this morning. This time Gus climbed out and roared at her to leave and never come back, loud enough to be heard at the mill. She ran off crying. A squirrel says she told her mother she isn't going back.",
+        "image": "img/paper/day-009-shout.svg",
+        "image_alt": "Gus shouting from his barrel as a young rabbit runs off"
+      },
+      {
+        "headline": "Jar Flickers, Crowd Thins",
+        "body": "Marty tried to relight his jar at dusk. It glowed blue for about a minute, then fizzled. About half as many critters came to watch as last time. Marty says it's \"tuning.\"",
+        "image": "img/paper/day-009-flicker.svg",
+        "image_alt": "Marty's jar with a faint blue flicker at dusk"
+      },
+      {
+        "headline": "River Delivers: One Sock",
+        "body": "Striped, human, damp. Unclaimed.",
+        "image": "img/paper/day-009-sock.svg",
+        "image_alt": "A striped human sock on the riverbank"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "frog",
+      "time": "9:10 PM",
+      "text": "Watched the jar tonight. It did a blue thing for about a minute and then it didn't. Still better than my evening.",
+      "votes": 61,
+      "reactions": {
+        "😂": 24,
+        "🫙": 9
+      },
+      "comments": [
+        {
+          "author": "marty",
+          "text": "Tuning."
+        },
+        {
+          "author": "spotted_frog",
+          "text": "Last time I was this close to science I went spotty. Standing at the back now."
+        }
+      ]
+    },
+    {
+      "author": "squirrel",
+      "time": "4:30 PM",
+      "text": "Found a striped sock by the mill. One (1) sock. Where is the other sock. Who has the other sock.",
+      "image": "img/paper/day-009-sock.svg",
+      "image_alt": "A striped human sock on the riverbank",
+      "votes": 88,
+      "reactions": {
+        "🧦": 31,
+        "🤔": 12
+      },
+      "comments": [
+        {
+          "author": "boot_frogs",
+          "text": "We have a boot. We do not need a sock. Please stop asking us."
+        },
+        {
+          "author": "raccoon",
+          "text": "might want it. might not. will decide later"
+        }
+      ]
+    },
+    {
+      "author": "frog_mom",
+      "time": "1:15 PM",
+      "text": "Sending hugs to a little one who had a very hard morning. You are always welcome at the mill pond, sweet pea.",
+      "votes": 142,
+      "reactions": {
+        "❤️": 96
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "Her mom says she's okay. Sad, but okay. We're bringing carrots."
+        },
+        {
+          "author": "hazel",
+          "text": "The whole canopy heard it. Nobody deserves that."
+        }
+      ]
+    },
+    {
+      "author": "rabbit",
+      "time": "12:40 PM",
+      "text": "My cousin coughed ALL WINTER. One spoon of Carolyn's new tonic and she stopped by LUNCH. I am in the line right now. The line is past the mill.",
+      "votes": 203,
+      "reactions": {
+        "🙌": 58,
+        "🐭": 20
+      },
+      "comments": [
+        {
+          "author": "carolyn",
+          "text": "I told you. I told all of you. Line up and stop complaining about the line."
+        },
+        {
+          "author": "squirrel",
+          "text": "Any green spots this time?"
+        },
+        {
+          "author": "carolyn",
+          "text": "Green spots would mean it's working harder. Next."
+        }
+      ]
+    },
+    {
+      "author": "johan",
+      "time": "7:05 AM",
+      "text": "Two.",
+      "votes": 97,
+      "reactions": {
+        "😬": 40,
+        "🪵": 22
+      },
+      "comments": [
+        {
+          "author": "mickey",
+          "text": "Two from the tower base, to be clear. Not from the stores. The stores are counted."
+        },
+        {
+          "author": "bram",
+          "text": "Whoever borrowed Johan's logs will find that a kingdom remembers. Come forward and all is forgiven. Mostly."
+        }
+      ]
+    },
+    {
+      "author": "hazel",
+      "time": "6:50 AM",
+      "text": "No frost! Kits are out on the spoon slide already. Burn small still, says Mickey, but today we burn nothing at all.",
+      "votes": 74,
+      "reactions": {
+        "☀️": 33
+      },
+      "comments": [
+        {
+          "author": "young_rabbit",
+          "text": "warm"
+        }
+      ]
+    }
+  ]
+}

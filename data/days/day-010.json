@@ -1,0 +1,181 @@
+{
+  "day": 10,
+  "season": "Early Spring",
+  "town": "Lantern Hollow",
+  "paper": {
+    "stories": [
+      {
+        "headline": "A Boat Comes to Lantern Hollow",
+        "body": "An overturned human canoe came down the river this morning and wedged itself against the mill, nearly blocking the wheel. It took twenty frogs and Johan to drag it onto the bank. It's long enough to carry half the town. Everyone has an opinion on what it's for.",
+        "image": "img/paper/day-010-canoe.svg",
+        "image_alt": "Frogs and Johan dragging a long green canoe onto the riverbank by the mill"
+      },
+      {
+        "headline": "Bram Names It \"The Royal Barge\"",
+        "body": "Captain Bram climbed onto the canoe at noon and declared it the royal barge. Johan wants the wood for his tower, and Mickey wants it for fishing. Bram didn't overrule anyone yet, and instead put it to the council tomorrow. Several critters noticed he stayed standing on it the whole time.",
+        "image": "img/paper/day-010-barge.svg",
+        "image_alt": "Captain Bram standing on the canoe with a little crown"
+      },
+      {
+        "headline": "Mickey Seen Downstream?",
+        "body": "A squirrel from the high branches swears she saw Mickey land \"way down past the bend, near where Patchy Town is,\" yesterday, when he said he was upstream checking the fishing. Mickey says she must have seen another eagle. Captain Bram asked to speak with him privately that evening. Neither would say what was said.",
+        "image": "img/paper/day-010-downstream.svg",
+        "image_alt": "A squirrel on a branch watching an eagle far down the river"
+      },
+      {
+        "headline": "Court Case Shelved",
+        "body": "The skunk quit the jury this morning, citing \"personal reasons and also boredom.\" With no jurors left, Judge Beatrice postponed Johan v. Marty until further notice. For the first time, Johan and Marty agree on something: they're both angry at her.",
+        "image": "img/paper/day-010-shelved.svg",
+        "image_alt": "Six empty jury stumps with a POSTPONED notice"
+      },
+      {
+        "headline": "Darwin Followed",
+        "body": "The fox left at dawn with his map and came back within the hour, furious. He says someone was following him into the woods and ran when he turned around. He has boarded up the front of his den. He still isn't speaking, except to tell the squirrel who keeps waving at him to stop.",
+        "image": "img/paper/day-010-boarded.svg",
+        "image_alt": "The front of Darwin's den boarded up with planks"
+      },
+      {
+        "headline": "Soft Rain, First Green",
+        "body": "A gentle rain all afternoon, and the first green shoots are up along the riverbank. The rabbits are cautiously optimistic.",
+        "image": "img/paper/day-010-green.svg",
+        "image_alt": "Soft rain over green shoots on the riverbank, with a rabbit"
+      }
+    ]
+  },
+  "feed": [
+    {
+      "author": "young_rabbit",
+      "time": "6:20 PM",
+      "text": "green!!!",
+      "image": "img/paper/day-010-green.svg",
+      "image_alt": "Soft rain over green shoots on the riverbank",
+      "votes": 156,
+      "reactions": {
+        "🌱": 70,
+        "❤️": 44
+      },
+      "comments": [
+        {
+          "author": "rabbit",
+          "text": "Cautiously. Optimistic. Nobody get excited. Okay I'm a little excited."
+        },
+        {
+          "author": "frog_mom",
+          "text": "So glad to see you posting, sweet pea."
+        }
+      ]
+    },
+    {
+      "author": "squirrel",
+      "time": "3:40 PM",
+      "text": "I waved at Darwin again. He told me to stop. That's the first thing he's said to anyone in days, so honestly, progress.",
+      "votes": 118,
+      "reactions": {
+        "👋": 36,
+        "😂": 29
+      },
+      "comments": [
+        {
+          "author": "hazel",
+          "text": "Maybe stop waving."
+        },
+        {
+          "author": "squirrel",
+          "text": "Maybe I will wave LESS."
+        }
+      ]
+    },
+    {
+      "author": "bram",
+      "time": "12:02 PM",
+      "text": "Lantern Hollow has a ROYAL BARGE. The river herself delivered it to our mill, and I accept her gift on behalf of the kingdom. Council decides its use tomorrow. I will be standing on it until then.",
+      "image": "img/paper/day-010-barge.svg",
+      "image_alt": "Captain Bram standing on the canoe with a little crown",
+      "votes": 214,
+      "reactions": {
+        "👑": 62,
+        "🛶": 48,
+        "🙄": 19
+      },
+      "comments": [
+        {
+          "author": "johan",
+          "text": "Wood."
+        },
+        {
+          "author": "frog",
+          "text": "Buddy, twenty of us dragged that thing up the bank. Least you could do is get off it."
+        },
+        {
+          "author": "bram",
+          "text": "And the kingdom thanks all twenty of you. Magnificently."
+        }
+      ]
+    },
+    {
+      "author": "skunk",
+      "time": "10:05 AM",
+      "text": "Stepped down from the jury. Personal reasons. Also boredom. It was mostly boredom.",
+      "votes": 64,
+      "reactions": {
+        "😂": 41,
+        "⚖️": 6
+      },
+      "comments": [
+        {
+          "author": "beatrice",
+          "text": "Thank you for your service. The case is postponed until further notice. I'm still looking for six critters willing to sit for one afternoon, if anyone is."
+        },
+        {
+          "author": "marty",
+          "text": "Postponed. Incredible. Science waits for no one, but apparently justice does."
+        },
+        {
+          "author": "johan",
+          "text": "No."
+        }
+      ]
+    },
+    {
+      "author": "mickey",
+      "time": "9:30 AM",
+      "text": "For the record, the canoe would feed the town for a season if we fished from it. Stores math, not opinion.",
+      "votes": 80,
+      "reactions": {
+        "🎣": 27
+      },
+      "comments": [
+        {
+          "author": "squirrel",
+          "text": "Also, were you downstream yesterday? I really think I saw you near the bend."
+        },
+        {
+          "author": "mickey",
+          "text": "Another eagle."
+        },
+        {
+          "author": "raccoon",
+          "text": "there are other eagles?"
+        }
+      ]
+    },
+    {
+      "author": "boot_frogs",
+      "time": "8:15 AM",
+      "text": "Big green boat stuck on the mill wheel. Twenty of us pulling plus the big quiet one. It is on the bank now. Our backs are not fine.",
+      "image": "img/paper/day-010-canoe.svg",
+      "image_alt": "Frogs and Johan dragging a long green canoe onto the bank",
+      "votes": 131,
+      "reactions": {
+        "💪": 44,
+        "🛶": 30
+      },
+      "comments": [
+        {
+          "author": "tadpole",
+          "text": "i helped by watching"
+        }
+      ]
+    }
+  ]
+}
