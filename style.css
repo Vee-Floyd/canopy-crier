@@ -77,3 +77,25 @@ main{max-width:760px;margin:0 auto;padding:16px 12px 40px}
 .story-img{display:block;width:100%;height:auto;border:1px solid var(--ink);margin:0 0 8px;filter:sepia(.25)}
 .brand{display:flex;flex-direction:column;line-height:1.1}
 .town{font-family:system-ui,-apple-system,sans-serif;font-weight:500;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+
+/* Character cards */
+a.cast-card{display:block;text-decoration:none;color:inherit;transition:transform .1s}
+a.cast-card:active{transform:scale(.98)}
+.cast-hint{color:var(--muted);text-align:center;margin:4px 0 12px;font-size:.9rem}
+.back{display:inline-block;margin:0 0 10px;color:var(--accent);font-weight:600;text-decoration:none}
+.character{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px}
+.char-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.char-head img{width:88px;height:88px;border-radius:50%;flex:none}
+.char-head h2{margin:0;font-family:Georgia,serif;font-size:1.5rem}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;margin:0 0 14px}
+.facts dt{font-weight:700;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+.facts dd{margin:0}
+.spoiler-note{color:var(--muted);font-size:.85rem;margin:8px 0}
+.facet{margin-top:12px}
+.facet h4{margin:0 0 6px;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
+.spoiler{position:relative;display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#efe8d8;border:1px solid var(--line);border-radius:10px;padding:12px;cursor:pointer;overflow:hidden;min-height:48px}
+.spoiler-text{filter:blur(7px);user-select:none;transition:filter .2s}
+.spoiler-cover{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,#3a4a30,#3a4a30 10px,#445638 10px,#445638 20px);color:#f7f1e3;font-weight:700;letter-spacing:.04em;transition:opacity .2s}
+.spoiler.shown .spoiler-text{filter:none;user-select:auto}
+.spoiler.shown .spoiler-cover{opacity:0;pointer-events:none}
+.spoiler.shown{background:#fffdf7}

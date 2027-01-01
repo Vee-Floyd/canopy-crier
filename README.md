@@ -16,14 +16,14 @@ A static site for a woodland town simulation: the daily paper, The Canopy Crier,
 
 ## Other files
 
-- `data/cast.json`: everyone who can post, with their portrait in `avatars/`. Add townsfolk here before they post.
+- `data/cast.json`: everyone who can post, with their portrait in `avatars/`. Add townsfolk here before they post. The eight named characters also carry `attitude`, `secret`, `goal` and `grudge`; the Cast page shows each character's card, with secret, goal and grudge hidden behind tap-to-reveal spoilers.
 - `avatars/`: drawn SVG portraits.
 - `img/`: drawings attached to feed posts.
 - `img/paper/`: one drawing per paper story, named by day and story, for example `img/paper/day-002-tower.svg`. Simple drawn SVG, about 400 by 220, no photos.
-- `index.html`, `style.css`, `app.js`: the site itself. Pages: `#/paper` (latest issue and archive), `#/paper/N` (one issue), `#/feed`, `#/cast`.
+- `index.html`, `style.css`, `app.js`: the site itself. Pages: `#/paper` (latest issue and archive), `#/paper/N` (one issue), `#/feed`, `#/cast` (everyone), `#/cast/bram` (one character's card).
 
 ## Content rules
 
-- The paper and feed only show what the town would know in public. Characters' secrets stay out.
+- The paper and feed only show what the town would know in public. Characters' secrets stay out of them; they live only behind the spoilers on the Cast page.
 - No affairs or infidelity storylines.
 - No em dashes in any text.

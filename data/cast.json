@@ -2,66 +2,98 @@
   "bram": {
     "name": "Captain Bram",
     "handle": "captain_bram",
-    "species": "black wolf",
-    "role": "Leader of the town",
+    "species": "Big black wolf",
+    "role": "Leader of Lantern Hollow",
     "avatar": "avatars/bram.svg",
-    "named": true
+    "named": true,
+    "attitude": "Grand and a bit pompous, full of kingdom talk and dismissive quips, but can show real grace when it counts. Happy to take the public credit.",
+    "secret": "As a cub he was separated from his family and raised for a while by outlaw humans, before he ran off or was let loose. He later won the fight for leadership. He fears being seen as less wild, and he has a soft spot for humans.",
+    "goal": "Turn the town into a kingdom where everyone lives like kings.",
+    "grudge": "Secretly jealous that his friend Mickey can fly."
   },
   "mickey": {
     "name": "Mickey",
     "handle": "mickey_stores",
-    "species": "golden eagle",
-    "role": "Stores keeper, second in command",
+    "species": "Golden eagle",
+    "role": "Stores keeper, second in command, Bram's friend",
     "avatar": "avatars/mickey.svg",
-    "named": true
+    "named": true,
+    "attitude": "Dry, terse and practical. Wants credit for the work nobody sees. Quiet hero.",
+    "secret": "He flies paid scouting trips for Patchy Town (never about home) and keeps the pay.",
+    "goal": "Get Lantern Hollow to absorb Patchy Town. It would serve Bram's dream, but it would look like betrayal.",
+    "grudge": "Resents Bram getting the glory for Mickey's unseen work."
   },
   "johan": {
     "name": "Johan",
     "handle": "johan_builds",
-    "species": "gorilla",
+    "species": "Gorilla",
     "role": "Builder",
     "avatar": "avatars/johan.svg",
-    "named": true
+    "named": true,
+    "attitude": "Quiet and keeps to himself. Near silent, one word answers.",
+    "secret": "He escaped a crashed human train he was riding with his girlfriend. He is secretly searching for her, and humans are still searching the crash area.",
+    "goal": "Build a giant tower \"to put the town on the map.\" Really, it's a lookout to find her.",
+    "grudge": "Marty, who competes with him for lumber, funding and attention."
   },
   "marty": {
     "name": "Marty",
     "handle": "marty_for_science",
-    "species": "raven",
+    "species": "Raven",
     "role": "Scientist",
     "avatar": "avatars/marty.svg",
-    "named": true
+    "named": true,
+    "attitude": "Eccentric and grandiose, quick with a deflecting one-liner (\"science\"). Gets emotional when praised.",
+    "secret": "He fled Patchy Town after his experiment wrecked it, and he wants this town's trust.",
+    "goal": "Invent something big enough for the history books. His idol is a famous figure who claimed to invent lightning.",
+    "grudge": "Johan, who calls his experiments toys and hogs the lumber."
   },
   "gus": {
     "name": "Gus",
     "handle": "gus_in_a_barrel",
-    "species": "badger",
-    "role": "Philosopher of the rain barrel",
+    "species": "Badger",
+    "role": "Barrel philosopher and mystic, lives in an old rain barrel at the town edge",
     "avatar": "avatars/gus.svg",
-    "named": true
+    "named": true,
+    "attitude": "Cryptic omens, grumpy, pushes everyone away.",
+    "secret": "A hidden mushroom grove that he believes is the source of his wisdom. It isn't; the wisdom is his own. He fears someone could take his place.",
+    "goal": "Find one real student, though his fear keeps driving everyone away.",
+    "grudge": "Marty, who explains away omens with science."
   },
   "carolyn": {
     "name": "Carolyn",
     "handle": "nurse_carolyn",
-    "species": "mouse",
-    "role": "Healer",
+    "species": "Mouse",
+    "role": "Healer, and the only one Bram listens to",
     "avatar": "avatars/carolyn.svg",
-    "named": true
+    "named": true,
+    "attitude": "Bossy, accepts no refusals, and spins side effects as proof it works.",
+    "secret": "She is slowly losing her mind from testing her own elixir on herself.",
+    "goal": "Finish the elixir that cures every sickness, whatever the cost.",
+    "grudge": "Unknown... for now."
   },
   "darwin": {
     "name": "Darwin",
     "handle": "darwin_maps",
-    "species": "fox",
-    "role": "Explorer and mapmaker",
+    "species": "Fox",
+    "role": "Explorer and outsider, often away",
     "avatar": "avatars/darwin.svg",
-    "named": true
+    "named": true,
+    "attitude": "Guarded loner. Won't explain himself, and gets threatening when crossed.",
+    "secret": "A quiet refuge home he built far off. He just wants to be alone.",
+    "goal": "Map the whole area but leave his refuge off, so everyone thinks it's all mapped and nobody goes searching.",
+    "grudge": "Society in general."
   },
   "beatrice": {
     "name": "Judge Beatrice",
     "handle": "judge_beatrice",
-    "species": "bear",
-    "role": "Judge",
+    "species": "Bear",
+    "role": "Judge, with the muscle to enforce her rulings",
     "avatar": "avatars/beatrice.svg",
-    "named": true
+    "named": true,
+    "attitude": "Earnest and diligent. Keeps trying. Quietly stressed.",
+    "secret": "Crippling anxiety and constant second-guessing, even though she's always right.",
+    "goal": "Set up a jury system, though nobody wants jury duty.",
+    "grudge": "Johan and Marty, whose feud fills her docket. It never affects her rulings."
   },
   "frog": {
     "name": "a mill frog",

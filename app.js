@@ -104,13 +104,36 @@
     return (list || []).reduce(function (n, c) { return n + 1 + countComments(c.replies); }, 0);
   }
 
-  function renderCast(cast) {
+  function renderCast(cast, id) {
     var ids = Object.keys(cast).filter(function (k) { return cast[k].named; });
-    app.innerHTML = '<div class="cast-grid">' + ids.map(function (k) {
+    if (id && cast[id] && cast[id].named) { renderCharacter(cast[id]); return; }
+    app.innerHTML = '<p class="cast-hint">Tap anyone to open their card.</p><div class="cast-grid">' + ids.map(function (k) {
       var p = cast[k];
-      return '<div class="cast-card"><img src="' + esc(p.avatar) + '" alt="' + esc(p.name) + '"><h3>' + esc(p.name) +
-        '</h3><div class="sp">' + esc(p.species) + '</div><div class="role">' + esc(p.role) + '</div><div class="handle">@' + esc(p.handle) + '</div></div>';
+      return '<a class="cast-card" href="#/cast/' + esc(k) + '"><img src="' + esc(p.avatar) + '" alt="' + esc(p.name) + '"><h3>' + esc(p.name) +
+        '</h3><div class="sp">' + esc(p.species) + '</div><div class="role">' + esc(p.role) + '</div><div class="handle">@' + esc(p.handle) + '</div></a>';
     }).join("") + '</div>';
+  }
+
+  function spoiler(label, text) {
+    if (!text) return '';
+    return '<section class="facet"><h4>' + esc(label) + '</h4><button type="button" class="spoiler" aria-expanded="false">' +
+      '<span class="spoiler-text">' + esc(text) + '</span><span class="spoiler-cover">Tap to reveal</span></button></section>';
+  }
+
+  function renderCharacter(p) {
+    app.innerHTML = '<a class="back" href="#/cast">&larr; Everyone</a><article class="character">' +
+      '<div class="char-head"><img src="' + esc(p.avatar) + '" alt="' + esc(p.name) + '"><div><h2>' + esc(p.name) + '</h2>' +
+      '<div class="handle">@' + esc(p.handle) + '</div></div></div>' +
+      '<dl class="facts"><dt>Animal</dt><dd>' + esc(p.species) + '</dd><dt>Role</dt><dd>' + esc(p.role) + '</dd>' +
+      (p.attitude ? '<dt>Attitude</dt><dd>' + esc(p.attitude) + '</dd>' : '') + '</dl>' +
+      '<p class="spoiler-note">Spoilers below. Tap a box to uncover it.</p>' +
+      spoiler("Secret", p.secret) + spoiler("Goal", p.goal) + spoiler("Grudge", p.grudge) + '</article>';
+    Array.prototype.forEach.call(app.querySelectorAll(".spoiler"), function (b) {
+      b.addEventListener("click", function () {
+        var open = b.classList.toggle("shown");
+        b.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+    });
   }
 
   function route() {
@@ -121,7 +144,7 @@
     });
     window.scrollTo(0, 0);
     loadDays();
-    var p = tab === "cast" ? loadCast().then(renderCast) : loadAll().then(function (data) {
+    var p = tab === "cast" ? loadCast().then(function (c) { renderCast(c, parts[1]); }) : loadAll().then(function (data) {
       if (tab === "feed") renderFeed(data); else renderPaper(data, parseInt(parts[1], 10));
     });
     p.catch(function (e) { app.innerHTML = '<p class="empty">Could not load the town news. ' + esc(e.message) + '</p>'; });
